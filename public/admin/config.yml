@@ -1,0 +1,159 @@
+local_backend: true
+
+backend:
+  name: git-gateway
+  # Production: configure real repo + auth (do not commit secrets)
+  # name: github
+  # repo: <owner>/<repo>
+  # branch: main
+
+media_folder: "src/assets/images/uploads"
+public_folder: "/assets/images/uploads"
+
+collections:
+  - name: "settings"
+    label: "Site Settings"
+    files:
+      - name: "siteData"
+        label: "Business & Site Data"
+        file: "src/data/siteData.json"
+        format: "json"
+        fields:
+          - { label: "Business Name", name: "name", widget: "string" }
+          - { label: "Tagline", name: "tagline", widget: "string" }
+          - { label: "Description", name: "description", widget: "text" }
+          - { label: "Website URL", name: "url", widget: "string" }
+          - { label: "Locale", name: "locale", widget: "string" }
+          - { label: "License / Contractor Number", name: "license", widget: "string", required: false }
+          - { label: "Email", name: "email", widget: "string" }
+          - { label: "Phone (for tel link)", name: "phoneForTel", widget: "string" }
+          - { label: "Phone (formatted)", name: "phoneFormatted", widget: "string" }
+          - label: "Address"
+            name: "address"
+            widget: "object"
+            fields:
+              - { label: "Line 1", name: "lineOne", widget: "string" }
+              - { label: "Line 2", name: "lineTwo", widget: "string", required: false }
+              - { label: "City", name: "city", widget: "string" }
+              - { label: "State", name: "state", widget: "string" }
+              - { label: "ZIP", name: "zip", widget: "string" }
+              - { label: "Country", name: "country", widget: "string" }
+              - { label: "Google Maps Link", name: "mapLink", widget: "string", required: false }
+          - label: "Business Hours"
+            name: "hours"
+            widget: "list"
+            fields:
+              - { label: "Days", name: "days", widget: "string" }
+              - { label: "Time", name: "time", widget: "string" }
+          - { label: "Emergency Service Message", name: "emergencyService", widget: "string", required: false }
+          - label: "Socials"
+            name: "socials"
+            widget: "object"
+            fields:
+              - { label: "Facebook", name: "facebook", widget: "string", required: false }
+              - { label: "Instagram", name: "instagram", widget: "string", required: false }
+              - { label: "Google", name: "google", widget: "string", required: false }
+          - label: "Navigation"
+            name: "nav"
+            widget: "list"
+            fields:
+              - { label: "Label", name: "label", widget: "string" }
+              - { label: "Href", name: "href", widget: "string" }
+          - label: "Services"
+            name: "services"
+            widget: "list"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+          - label: "Reviews"
+            name: "reviews"
+            widget: "list"
+            fields:
+              - { label: "Quote", name: "quote", widget: "text" }
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Location", name: "location", widget: "string" }
+              - { label: "Rating", name: "rating", widget: "number", value_type: "int", min: 1, max: 5 }
+          - label: "About"
+            name: "about"
+            widget: "object"
+            fields:
+              - label: "Story Paragraphs"
+                name: "story"
+                widget: "list"
+                field: { label: "Paragraph", name: "paragraph", widget: "text" }
+              - label: "Team"
+                name: "team"
+                widget: "list"
+                fields:
+                  - { label: "Name", name: "name", widget: "string" }
+                  - { label: "Role", name: "role", widget: "string" }
+                  - { label: "Image URL/Path", name: "image", widget: "string" }
+          - label: "Trust Indicators"
+            name: "trustItems"
+            widget: "list"
+            fields:
+              - { label: "Label", name: "label", widget: "string" }
+              - { label: "Value", name: "value", widget: "string", required: false }
+          - label: "Footer Navigation"
+            name: "footerNav"
+            widget: "list"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - label: "Links"
+                name: "links"
+                widget: "list"
+                fields:
+                  - { label: "Label", name: "label", widget: "string" }
+                  - { label: "Href", name: "href", widget: "string" }
+
+      - name: "privacy"
+        label: "Privacy Policy"
+        file: "src/data/privacy.json"
+        format: "json"
+        fields:
+          - { label: "Effective Date", name: "effectiveDate", widget: "string" }
+          - label: "Sections"
+            name: "sections"
+            widget: "list"
+            fields:
+              - { label: "Heading", name: "heading", widget: "string" }
+              - label: "Content Paragraphs"
+                name: "content"
+                widget: "list"
+                field: { label: "Paragraph", name: "paragraph", widget: "text" }
+
+      - name: "terms"
+        label: "Terms of Service"
+        file: "src/data/terms.json"
+        format: "json"
+        fields:
+          - { label: "Effective Date", name: "effectiveDate", widget: "string" }
+          - label: "Sections"
+            name: "sections"
+            widget: "list"
+            fields:
+              - { label: "Heading", name: "heading", widget: "string" }
+              - label: "Content Paragraphs"
+                name: "content"
+                widget: "list"
+                field: { label: "Paragraph", name: "paragraph", widget: "text" }
+
+  - name: "blog"
+    label: "Blog"
+    folder: "src/content/blog"
+    create: true
+    extension: "md"
+    format: "frontmatter"
+    slug: "{{slug}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Description", name: "description", widget: "text" }
+      - { label: "Author", name: "author", widget: "string", default: "Team" }
+      - { label: "Date", name: "date", widget: "datetime" }
+      - label: "Tags"
+        name: "tags"
+        widget: "list"
+        required: false
+        field: { label: "Tag", name: "tag", widget: "string" }
+      - { label: "Draft", name: "draft", widget: "boolean", default: false, required: false }
+      - { label: "Body", name: "body", widget: "markdown" }
