@@ -1,0 +1,60 @@
+name: Build and Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build
+        run: pnpm build
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist/
+          retention-days: 7
+
+      # ------------------------------------------------------------------
+      # DEPLOY (configure when hosting details are confirmed)
+      #
+      # Option A: FTP (cPanel common)
+      # - name: Deploy via FTP
+      #   uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+      #   with:
+      #     server: ${{ secrets.CPANEL_FTP_SERVER }}
+      #     username: ${{ secrets.CPANEL_FTP_USERNAME }}
+      #     password: ${{ secrets.CPANEL_FTP_PASSWORD }}
+      #     local-dir: ./dist/
+      #     server-dir: ${{ secrets.CPANEL_FTP_SERVER_DIR }} # e.g. /public_html/
+      #
+      # Option B: SFTP/SSH (rsync) - preferred if available
+      # - name: Deploy via SSH
+      #   uses: easingthemes/ssh-deploy@main
+      #   with:
+      #     SSH_PRIVATE_KEY: ${{ secrets.CPANEL_SSH_KEY }}
+      #     REMOTE_HOST: ${{ secrets.CPANEL_SSH_HOST }}
+      #     REMOTE_USER: ${{ secrets.CPANEL_SSH_USER }}
+      #     SOURCE: "dist/"
+      #     TARGET: ${{ secrets.CPANEL_SSH_TARGET }} # e.g. /home/user/public_html/
+      # ------------------------------------------------------------------
