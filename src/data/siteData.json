@@ -1,20 +1,20 @@
 {
   "name": "AEST",
-  "tagline": "Website template variant (content TBD)",
-  "description": "AEST website variant based on Small Business Starter v2. Replace placeholder business details before production use.",
+  "tagline": "Cleaner Cooking for Every Home",
+  "description": "Improved cookstoves and charcoal briquettes for homes, schools and businesses.",
   "url": "https://example.com",
   "locale": "en_US",
   "license": "",
-  "email": "info@example.com",
-  "phoneForTel": "000-000-0000",
-  "phoneFormatted": "(000) 000-0000",
+  "email": "info@aestuganda.com",
+  "phoneForTel": "+256781096059",
+  "phoneFormatted": "+256 78 109 6059",
   "address": {
-    "lineOne": "Address line 1 (TBD)",
-    "lineTwo": "",
-    "city": "City",
-    "state": "State",
-    "zip": "00000",
-    "country": "US",
+    "lineOne": "Plot 2/4 Ebiru Road, Camp Swahili",
+    "lineTwo": "P.O. Box 873",
+    "city": "Soroti",
+    "state": "",
+    "zip": "",
+    "country": "Uganda",
     "mapLink": ""
   },
   "hours": [
@@ -47,16 +47,16 @@
       "href": "/about"
     },
     {
-      "label": "Services",
-      "href": "/services"
+      "label": "Products",
+      "href": "/products"
     },
     {
-      "label": "Reviews",
-      "href": "/reviews"
+      "label": "Gallery",
+      "href": "/gallery"
     },
     {
-      "label": "Blog",
-      "href": "/blog"
+      "label": "News",
+      "href": "/news"
     },
     {
       "label": "Contact",
@@ -65,28 +65,52 @@
   ],
   "services": [
     {
-      "title": "General Repairs",
-      "description": "From leaky faucets to broken drywall, our team handles everyday repairs quickly and professionally. We diagnose the issue, explain your options, and get it fixed — no surprises on the bill."
+      "title": "Household Stoves",
+      "description": "Made for the family kitchen. They use less charcoal than a traditional stove.",
+      "image": "https://images.unsplash.com/photo-1772567732969-c1506edf80a0?w=600&q=80",
+      "imageAlt": "Household stove"
     },
     {
-      "title": "Installations",
-      "description": "New fixtures, appliances, water heaters, ceiling fans, and more. We ensure every installation is up to code, properly tested, and backed by our workmanship guarantee."
+      "title": "Institutional Stoves",
+      "description": "Built for schools, hospitals and other places that cook for large numbers every day.",
+      "image": "https://images.unsplash.com/photo-1523413363574-c30aa1c2a516?w=600&q=80",
+      "imageAlt": "Institutional stove"
     },
     {
-      "title": "Inspections",
-      "description": "Comprehensive property inspections for homebuyers, sellers, and proactive homeowners. We identify potential issues before they become expensive emergencies."
+      "title": "Brooder Stoves",
+      "description": "Our brooder stoves help poultry farmers keep the brooder house comfortably heated.",
+      "image": "https://images.unsplash.com/photo-1761166518480-49279513d65f?w=600&q=80",
+      "imageAlt": "Brooder stove"
     },
     {
-      "title": "Remodeling",
-      "description": "Kitchen and bathroom remodels, basement finishing, and whole-home renovations. We manage the project from design through final walkthrough so you can enjoy the transformation."
+      "title": "Stick Charcoal Briquettes",
+      "description": "Our long briquettes stack neatly and work well for everyday cooking.",
+      "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=600&q=80",
+      "imageAlt": "Stick charcoal briquettes"
     },
     {
-      "title": "Emergency Service",
-      "description": "Burst pipes, electrical outages, and other urgent problems don't wait — and neither do we. Our emergency line is staffed 24/7 for rapid response when you need it most."
+      "title": "Honeycomb Charcoal Briquettes",
+      "description": "Made for brooding chicks in our brooder stoves.",
+      "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80",
+      "imageAlt": "Honeycomb charcoal briquettes"
     },
     {
-      "title": "Maintenance Plans",
-      "description": "Regular preventive maintenance keeps your systems running efficiently and extends their lifespan. Ask about our seasonal service packages for year-round peace of mind."
+      "title": "Pillow Charcoal Briquettes",
+      "description": "Small and easy to handle. Add just as many as the meal needs.",
+      "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&q=80",
+      "imageAlt": "Pillow charcoal briquettes"
+    },
+    {
+      "title": "Firelighters",
+      "description": "A simple way to light your charcoal or briquettes quickly.",
+      "image": "https://images.unsplash.com/photo-1772567732969-c1506edf80a0?w=600&q=80",
+      "imageAlt": "Firelighters"
+    },
+    {
+      "title": "Trainings",
+      "description": "Practical, hands-on trainings and sensitisation. Suited to community groups, schools and organisations. Contact us to arrange a session.",
+      "image": "https://images.unsplash.com/photo-1523413363574-c30aa1c2a516?w=600&q=80",
+      "imageAlt": "Training session"
     }
   ],
   "reviews": [
@@ -134,36 +158,47 @@
     ],
     "team": [
       {
-        "name": "John Smith",
-        "role": "Founder & Lead Technician",
+        "name": "Ikalany Betty",
+        "role": "Founder and CEO",
         "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=80"
       },
       {
-        "name": "Maria Garcia",
-        "role": "Operations Manager",
+        "name": "Helen Acuku",
+        "role": "Co-founder and Research & Development Officer",
         "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&q=80"
       },
       {
-        "name": "David Chen",
-        "role": "Senior Technician",
+        "name": "Enos Obicho",
+        "role": "Accountant",
+        "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80"
+      },
+      {
+        "name": "Opolot Simon Peter",
+        "role": "Operations Manager",
+        "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=80"
+      },
+      {
+        "name": "Omoja Innocent",
+        "role": "Transport Officer",
+        "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&q=80"
+      },
+      {
+        "name": "Acen Veronica",
+        "role": "Office Assistant",
         "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80"
       }
     ]
   },
   "trustItems": [
     {
-      "label": "Licensed"
+      "label": "Registered Company"
     },
     {
-      "label": "Fully Insured"
+      "label": "Woman-Led"
     },
     {
       "label": "Years Experience",
-      "value": "15+"
-    },
-    {
-      "label": "Jobs Completed",
-      "value": "2,500+"
+      "value": "10+"
     }
   ],
   "footerNav": [
@@ -175,16 +210,16 @@
           "href": "/about"
         },
         {
-          "label": "Services",
-          "href": "/services"
+          "label": "Products",
+          "href": "/products"
         },
         {
-          "label": "Reviews",
-          "href": "/reviews"
+          "label": "Gallery",
+          "href": "/gallery"
         },
         {
-          "label": "Blog",
-          "href": "/blog"
+          "label": "News",
+          "href": "/news"
         }
       ]
     },
@@ -194,14 +229,6 @@
         {
           "label": "Contact",
           "href": "/contact"
-        },
-        {
-          "label": "Privacy",
-          "href": "/privacy"
-        },
-        {
-          "label": "Terms",
-          "href": "/terms"
         }
       ]
     }

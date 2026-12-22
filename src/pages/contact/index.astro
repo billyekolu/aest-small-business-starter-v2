@@ -148,9 +148,7 @@ import { siteData } from "../../data/siteData";
                 </>
               )
             }
-            {siteData.address.city}, {siteData.address.state}{" "}{
-              siteData.address.zip
-            }
+            {siteData.address.city}{siteData.address.state ? `, ${siteData.address.state}` : ''}{siteData.address.zip ? ` ${siteData.address.zip}` : ''}{!siteData.address.state && !siteData.address.zip && siteData.address.country ? `, ${siteData.address.country}` : ''}
           </a>
         </div>
 

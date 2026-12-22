@@ -16,9 +16,9 @@ interface Props {
 
 const {
   topper = 'What We Do',
-  heading = 'Our Services',
+  heading = 'Our Products',
   description = 'From routine maintenance to complex projects, we deliver quality workmanship with honest pricing.',
-  services = siteData.services.map((s) => ({ ...s, href: '/services' })),
+  services = siteData.services.map((s) => ({ ...s, href: '/products' })),
 } = Astro.props;
 ---
 
@@ -34,7 +34,7 @@ const {
       {services.map((service) => (
         <li>
           <a
-            href={service.href || '/services'}
+            href={service.href || '/products'}
             class="group flex h-full cursor-pointer flex-col rounded-lg border border-border bg-background p-6 shadow-sm transition-shadow duration-200 hover:shadow-md"
           >
             <h3 class="font-heading text-h3 font-semibold text-text">{service.title}</h3>

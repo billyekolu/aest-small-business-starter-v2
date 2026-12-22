@@ -6,7 +6,6 @@ import Hero from '../components/Hero.astro';
 import TrustBar from '../components/TrustBar.astro';
 import Services from '../components/Services.astro';
 import About from '../components/About.astro';
-import Reviews from '../components/Reviews.astro';
 import Gallery from '../components/Gallery.astro';
 import CTA from '../components/CTA.astro';
 import { brand } from '../config/brand';
@@ -35,12 +34,29 @@ import { siteData } from '../data/siteData';
 >
   <Header slot="header" />
 
-  <Hero />
+  <Hero topper="" ctaLabel="Contact Us" secondaryLabel="Our Products" secondaryHref="/products" />
   <TrustBar />
-  <Services />
-  <About />
-  <Reviews />
-  <Gallery />
+  <Services
+    heading="Our Products"
+    description="Affordable, cleaner cooking solutions for homes and institutions."
+  />
+  <About
+    heading="Clean Energy Led By Women"
+    body={[
+      "By 2012, firewood and charcoal were getting harder to find across Uganda. We founded AEST in June that year to give families and institutions affordable energy-efficient charcoal briquettes and improved cookstoves.",
+    ]}
+    benefits={[
+      "Fuel made from agricultural waste",
+      "Stoves designed to save fuel",
+      "Jobs and income for the community",
+    ]}
+    ctaLabel="Read Our Story"
+  />
+  <Gallery
+    description="Here's a look at what we make and where it's used."
+    ctaLabel="See more of our work"
+    ctaHref="/gallery"
+  />
   <CTA />
 
   <Footer slot="footer" />

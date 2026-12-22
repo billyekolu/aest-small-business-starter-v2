@@ -77,7 +77,8 @@ const { footerNav } = siteData;
           <li>
             <a href={siteData.address.mapLink} target="_blank" rel="noopener noreferrer" class="transition-colors hover:text-white">
               {siteData.address.lineOne}<br />
-              {siteData.address.city}, {siteData.address.state}{" "}{siteData.address.zip}
+              {siteData.address.lineTwo && <>{siteData.address.lineTwo}<br /></>}
+              {siteData.address.city}{siteData.address.state ? `, ${siteData.address.state}` : ''}{siteData.address.zip ? ` ${siteData.address.zip}` : ''}{!siteData.address.state && !siteData.address.zip && siteData.address.country ? `, ${siteData.address.country}` : ''}
             </a>
           </li>
         </ul>

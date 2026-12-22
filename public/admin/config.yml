@@ -59,13 +59,15 @@ collections:
             fields:
               - { label: "Label", name: "label", widget: "string" }
               - { label: "Href", name: "href", widget: "string" }
-          - label: "Services"
+          - label: "Products"
             name: "services"
             widget: "list"
             fields:
               - { label: "Title", name: "title", widget: "string" }
               - { label: "Description", name: "description", widget: "text" }
-          - label: "Reviews"
+              - { label: "Image URL", name: "image", widget: "string", required: false }
+              - { label: "Image Alt Text", name: "imageAlt", widget: "string", required: false }
+          - label: "Gallery Reviews"
             name: "reviews"
             widget: "list"
             fields:
@@ -139,7 +141,7 @@ collections:
                 field: { label: "Paragraph", name: "paragraph", widget: "text" }
 
   - name: "blog"
-    label: "Blog"
+    label: "News"
     folder: "src/content/blog"
     create: true
     extension: "md"
@@ -156,4 +158,8 @@ collections:
         required: false
         field: { label: "Tag", name: "tag", widget: "string" }
       - { label: "Draft", name: "draft", widget: "boolean", default: false, required: false }
+      - { label: "Image", name: "image", widget: "image", required: false }
+      - { label: "Image Alt Text", name: "imageAlt", widget: "string", required: false }
+      - { label: "Source URL", name: "sourceUrl", widget: "string", required: false }
+      - { label: "Source Name", name: "sourceName", widget: "string", required: false }
       - { label: "Body", name: "body", widget: "markdown" }

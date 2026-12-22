@@ -45,6 +45,18 @@ export const aboutImage: ImageMetadata | undefined = undefined;
 //comment out above and uncomment below to use your own image
 // export { aboutImage };
 
+// ── About page full-width images ──────────────────────────────────────────────
+// Two stacked, full-container-width images shown after the team section.
+// Recommended: landscape, at least 1600 × 900 px.
+// To use local files: drop into src/assets/images/about/, then uncomment imports.
+//
+// import aboutFullWidthImage1 from '../assets/images/about/about-wide-1.jpg';
+// import aboutFullWidthImage2 from '../assets/images/about/about-wide-2.jpg';
+export const aboutFullWidthImage1: ImageMetadata | string =
+  'https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1600&q=80';
+export const aboutFullWidthImage2: ImageMetadata | string =
+  'https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1600&q=80';
+
 // ── Gallery — auto-discovered ─────────────────────────────────────────────────
 // Drop any number of image files into src/assets/images/gallery/ and they will
 // appear in the gallery automatically — no code changes needed.

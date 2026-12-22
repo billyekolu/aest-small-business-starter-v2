@@ -4,7 +4,7 @@ description: Step-by-step instructions for deploying your small business website
 author: Team
 date: 2026-02-15
 tags: [guide, deployment]
-draft: false
+draft: true
 ---
 
 This template is pre-configured for Netlify deployment. The `netlify.toml` file in the project root handles the build command, publish directory, and security headers automatically.

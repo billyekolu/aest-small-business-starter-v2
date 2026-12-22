@@ -4,9 +4,9 @@
  */
 export const brand = {
   name: 'AEST',
-  tagline: 'Website template variant (content TBD)',
+  tagline: 'Cleaner Cooking for Every Home',
   description:
-    'AEST website variant based on Small Business Starter v2. Replace placeholder business details before production use.',
+    'Improved cookstoves and charcoal briquettes for homes, schools and businesses.',
   url: 'https://example.com',
   locale: 'en_US',
   fonts: {

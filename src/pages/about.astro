@@ -7,6 +7,7 @@ import CTA from '../components/CTA.astro';
 import { Image } from 'astro:assets';
 import { brand } from '../config/brand';
 import { siteData } from '../data/siteData';
+import { aboutFullWidthImage1, aboutFullWidthImage2 } from '../config/images';
 
 const { about } = siteData;
 ---
@@ -18,29 +19,58 @@ const { about } = siteData;
 
   <!-- Story -->
   <section class="py-section">
-    <div class="mx-auto grid max-w-site grid-cols-1 items-center gap-8 px-4 sm:px-6 lg:grid-cols-2 lg:gap-14">
-      <div class="overflow-hidden rounded-lg shadow-lg">
-        <Image
-          src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=800&q=80"
-          alt="Our team planning a project together"
-          width={800}
-          height={600}
-          loading="lazy"
-          class="size-full object-cover"
-        />
-      </div>
-      <div class="space-y-5">
-        <span class="text-topper font-bold uppercase tracking-widest text-accent">Our Story</span>
-        <h2 class="font-heading text-h2 font-bold uppercase text-text">Built on trust, driven by quality</h2>
-        {about.story.map((paragraph) => (
-          <p class="text-text-muted leading-relaxed">{paragraph}</p>
-        ))}
+    <div class="mx-auto max-w-site px-4 sm:px-6">
+      <div class="grid grid-cols-1 items-center gap-8 lg:grid-cols-2 lg:gap-14">
+        <div class="overflow-hidden rounded-lg shadow-lg">
+          <Image
+            src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=800&q=80"
+            alt="Our team planning a project together"
+            width={800}
+            height={600}
+            loading="lazy"
+            class="size-full object-cover"
+          />
+        </div>
+        <div class="space-y-5">
+          <h2 class="font-heading text-h2 font-bold uppercase text-text">Our Story</h2>
+          <p class="text-text-muted leading-relaxed">
+            AEST was founded in June 2012 in response to the increasing scarcity of firewood and wood charcoal in Uganda, and the need for clean sustainable alternative sources of cooking fuel.
+          </p>
+          <p class="text-text-muted leading-relaxed">
+            The enterprise aims to eradicate over dependence on wood fuel in Uganda by making organic charcoal for cooking from agricultural waste as an alternative to wood fuel among households and institutions in urban and peri urban areas in Eastern Uganda.
+          </p>
+          <p class="text-text-muted leading-relaxed">
+            We make and distribute cost-cutting, energy-efficient and environmentally friendly charcoal briquettes and improved cook stoves.
+          </p>
+          <p class="text-text-muted leading-relaxed">
+            AEST work seeks to promote women’s equality in our communities by giving them better working solutions and offering them equal social and economic growth opportunities.
+          </p>
+
+          <h3 class="font-heading text-h3 font-bold uppercase text-text">Our Mission</h3>
+          <p class="text-text-muted leading-relaxed">
+            To increase the usage of affordable clean cooking solutions for low-income households and institutions that meet customer and environmental needs in North-eastern Uganda.
+          </p>
+
+          <h3 class="font-heading text-h3 font-bold uppercase text-text">Our Vision</h3>
+          <p class="text-text-muted leading-relaxed">
+            To be a leading provider of clean and affordable cooking solutions in North-eastern Uganda.
+          </p>
+
+          <h3 class="font-heading text-h3 font-bold uppercase text-text">Our Values</h3>
+          <ul class="space-y-2 text-text-muted" role="list">
+            <li>Environmental Protection</li>
+            <li>Team Work</li>
+            <li>Partnership</li>
+            <li>Accountability</li>
+            <li>Gender Equality</li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- Team -->
-  <section class="bg-surface py-section">
+  <section class="py-section">
     <div class="mx-auto max-w-site px-4 sm:px-6">
       <div class="mx-auto mb-10 max-w-2xl text-center">
         <span class="text-topper font-bold uppercase tracking-widest text-accent">Our Team</span>
@@ -64,6 +94,34 @@ const { about } = siteData;
             </div>
           </div>
         ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Full-width images -->
+  <section class="pb-section">
+    <div class="mx-auto max-w-site space-y-6 px-4 sm:px-6">
+      <div class="overflow-hidden rounded-lg shadow-lg aspect-[16/9]">
+        <Image
+          src={aboutFullWidthImage1}
+          alt="AEST team and community at work"
+          width={1600}
+          height={900}
+          loading="lazy"
+          decoding="async"
+          class="size-full object-cover"
+        />
+      </div>
+      <div class="overflow-hidden rounded-lg shadow-lg aspect-[16/9]">
+        <Image
+          src={aboutFullWidthImage2}
+          alt="Clean cooking solutions in use"
+          width={1600}
+          height={900}
+          loading="lazy"
+          decoding="async"
+          class="size-full object-cover"
+        />
       </div>
     </div>
   </section>

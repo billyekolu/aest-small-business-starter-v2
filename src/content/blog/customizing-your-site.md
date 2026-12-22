@@ -4,7 +4,7 @@ description: Learn how to personalise every aspect of this template — from bra
 author: Team
 date: 2026-02-01
 tags: [guide, customisation]
-draft: false
+draft: true
 ---
 
 One of the best things about this template is how easy it is to make it your own. No need to dig through dozens of files — all the important settings are centralised.

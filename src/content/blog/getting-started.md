@@ -4,7 +4,7 @@ description: A quick guide to setting up your new small business website using t
 author: Team
 date: 2026-01-15
 tags: [guide, setup]
-draft: false
+draft: true
 ---
 
 Welcome to your new small business website! This template is designed to get you online fast with a professional, mobile-first site that loads in under a second.

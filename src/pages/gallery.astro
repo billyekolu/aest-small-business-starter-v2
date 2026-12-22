@@ -1,0 +1,134 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import Banner from '../components/Banner.astro';
+import CTA from '../components/CTA.astro';
+import { Image } from 'astro:assets';
+import { brand } from '../config/brand';
+import { galleryImages } from '../config/images';
+
+const videos = [
+  { id: 'SkKAJQBUgZM', title: 'Ugandan develops new cooking fuel to save trees' },
+  { id: 'm2uL23Pmihw', title: 'Speaking with Betty Ikalany, Clean Cooking Alliance Woman Entrepreneur of the Year 2017' },
+  { id: 'O1RqpVTwyZU', title: 'A Cleaner Burn' },
+  { id: '-IsaynFASRw', title: 'Teso Women Development Initiatives - TEWDI (Soroti, Uganda)' },
+  { id: 'ot_RGeOBnA8', title: "From Waste to Wealth: Betty Ikalany's Journey with GLOFORD Uganda | MAKAR Briquettes" },
+  { id: 'veZZATei7Bs', title: 'Ikalany Betty — SE Outreach Accelerator' },
+];
+
+const INITIAL_PHOTOS = 9;
+---
+
+<BaseLayout
+  title="Media Gallery"
+  description={`Explore photos and videos from ${brand.name}.`}
+>
+  <Header slot="header" />
+
+  <Banner title="Media Gallery" />
+
+  <!-- Photos -->
+  <section class="py-section">
+    <div class="mx-auto max-w-site px-4 sm:px-6">
+      <div class="mx-auto mb-10 max-w-2xl text-center lg:mb-14">
+        <h2 class="font-heading text-h2 font-bold uppercase text-text">Photos</h2>
+        <p class="mt-3 text-text-muted leading-relaxed">A look at our work, products, and community.</p>
+      </div>
+
+      <div id="photos-grid" class="grid grid-cols-1 gap-3 sm:gap-4 md:grid-cols-2 lg:grid-cols-3">
+        {galleryImages.map(({ src, alt }, index) => (
+          <div class:list={['group relative overflow-hidden rounded-lg aspect-4/3 bg-surface', index >= INITIAL_PHOTOS && 'hidden']} data-photo-item>
+            <Image
+              src={src}
+              alt={alt}
+              width={600}
+              height={450}
+              loading="lazy"
+              decoding="async"
+              class="size-full object-cover transition-transform duration-300 group-hover:scale-105"
+            />
+            <div class="absolute inset-0 flex items-end bg-linear-to-t from-dark/60 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+              <p class="p-3 text-sm font-medium text-white sm:p-4">{alt}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      {galleryImages.length > INITIAL_PHOTOS && (
+        <div class="mt-10 text-center">
+          <button
+            id="load-more-photos"
+            type="button"
+            class="inline-flex min-h-11 items-center justify-center rounded-md border-2 border-primary px-6 py-3 text-base font-bold text-primary transition-colors hover:bg-primary hover:text-primary-fg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+            data-total={galleryImages.length}
+            data-initial={INITIAL_PHOTOS}
+            data-step={INITIAL_PHOTOS}
+          >
+            Load more photos
+          </button>
+        </div>
+      )}
+    </div>
+  </section>
+
+  <!-- Videos -->
+  <section class="bg-surface py-section">
+    <div class="mx-auto max-w-site px-4 sm:px-6">
+      <div class="mx-auto mb-10 max-w-2xl text-center lg:mb-14">
+        <h2 class="font-heading text-h2 font-bold uppercase text-text">Videos</h2>
+        <p class="mt-3 text-text-muted leading-relaxed">Watch stories and features about our work.</p>
+      </div>
+
+      <div class="grid grid-cols-1 gap-6 lg:grid-cols-2">
+        {videos.map((video) => (
+          <div class="overflow-hidden rounded-lg border border-border bg-background shadow-sm">
+            <div class="aspect-video bg-dark">
+              <iframe
+                src={`https://www.youtube-nocookie.com/embed/${video.id}`}
+                title={video.title}
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+                class="size-full"
+              ></iframe>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <CTA />
+
+  <Footer slot="footer" />
+</BaseLayout>
+
+<script>
+  function initLoadMorePhotos() {
+    const button = document.getElementById('load-more-photos') as HTMLButtonElement | null;
+    const grid = document.getElementById('photos-grid');
+    if (!button || !grid) return;
+    if (button.dataset.bound === 'true') return;
+    button.dataset.bound = 'true';
+
+    const items = Array.from(grid.querySelectorAll<HTMLElement>('[data-photo-item]'));
+    const step = Number(button.dataset.step || 9);
+    let visible = Number(button.dataset.initial || 9);
+
+    const update = () => {
+      items.forEach((item, index) => item.classList.toggle('hidden', index >= visible));
+      button.classList.toggle('hidden', visible >= items.length);
+    };
+
+    button.addEventListener('click', () => {
+      visible = Math.min(visible + step, items.length);
+      update();
+    });
+
+    update();
+  }
+
+  document.addEventListener('astro:page-load', initLoadMorePhotos);
+</script>
