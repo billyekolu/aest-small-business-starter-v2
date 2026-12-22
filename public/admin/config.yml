@@ -272,6 +272,22 @@ collections:
               - { label: "Title", name: "title", widget: "string" }
               - { label: "YouTube URL or ID", name: "youtubeId", widget: "string", hint: "Paste a full YouTube link or just the video ID (e.g. SkKAJQBUgZM)" }
 
+      - name: "partners"
+        label: "Partners"
+        file: "src/data/partners.json"
+        format: "json"
+        fields:
+          - { label: "Heading", name: "heading", widget: "string" }
+          - { label: "Description", name: "description", widget: "string", required: false }
+          - label: "Partner Logos"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.name}}"
+            fields:
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Logo", name: "logo", widget: "image" }
+              - { label: "Website URL", name: "url", widget: "string", required: false }
+
   - name: "blog"
     label: "News"
     folder: "src/content/blog"

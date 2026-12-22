@@ -1,0 +1,58 @@
+{
+  "heading": "Our Partners",
+  "description": "Organizations that support and collaborate with our work.",
+  "items": [
+    {
+      "name": "Mercy Corps",
+      "logo": "/images/partners/mercy-corps.png"
+    },
+    {
+      "name": "Ministry of Water and Environment",
+      "logo": "/images/partners/mwe.jpg"
+    },
+    {
+      "name": "NEMA",
+      "logo": "/images/partners/nema.jpg"
+    },
+    {
+      "name": "Eileen Fisher",
+      "logo": "/images/partners/eileen-fisher.jpg"
+    },
+    {
+      "name": "Global Alliance for Clean Cookstoves",
+      "logo": "/images/partners/global-alliance-clean-cookstoves.png"
+    },
+    {
+      "name": "Harvest Fuel Initiative",
+      "logo": "/images/partners/harvest-fuel-initiative.png"
+    },
+    {
+      "name": "International Development Innovation Network",
+      "logo": "/images/partners/idin.png"
+    },
+    {
+      "name": "MIT D-Lab",
+      "logo": "/images/partners/mit-dlab.png"
+    },
+    {
+      "name": "The New York Forum Africa",
+      "logo": "/images/partners/new-york-forum-africa.jpg"
+    },
+    {
+      "name": "SEED",
+      "logo": "/images/partners/seed.png"
+    },
+    {
+      "name": "SEForum",
+      "logo": "/images/partners/seforum.png"
+    },
+    {
+      "name": "Soroti City",
+      "logo": "/images/partners/soroti-city.png"
+    },
+    {
+      "name": "USAID / UC Davis",
+      "logo": "/images/partners/usaid-ucdavis.png"
+    }
+  ]
+}
