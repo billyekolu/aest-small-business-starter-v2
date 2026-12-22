@@ -50,8 +50,8 @@ Notes:
 - `astro.config.mjs` — Astro config
 
 ## Deployment notes
-- Public site is static (`output: static`), suitable for cPanel hosting (`dist/`).
-- CMS content changes are committed to GitHub; the live site updates after your deploy/build process publishes the latest built `dist/` to cPanel.
+- Public site is static (`output: static`), suitable for standard static web hosting (`dist/`).
+- CMS content changes are committed to GitHub; the live site updates after your deploy/build process publishes the latest built `dist/` to your hosting web root.
 - Contact page currently uses a Tally embed (Netlify Forms markup kept commented in code for reference).
 
 ## Migration note

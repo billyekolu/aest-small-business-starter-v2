@@ -40,23 +40,23 @@ jobs:
       # ------------------------------------------------------------------
       # DEPLOY (configure when hosting details are confirmed)
       #
-      # Option A: FTP (cPanel common)
+      # Option A: FTP/FTPS (common on shared hosting)
       # - name: Deploy via FTP
       #   uses: SamKirkland/FTP-Deploy-Action@v4.3.5
       #   with:
-      #     server: ${{ secrets.CPANEL_FTP_SERVER }}
-      #     username: ${{ secrets.CPANEL_FTP_USERNAME }}
-      #     password: ${{ secrets.CPANEL_FTP_PASSWORD }}
+      #     server: ${{ secrets.FTP_SERVER }}
+      #     username: ${{ secrets.FTP_USERNAME }}
+      #     password: ${{ secrets.FTP_PASSWORD }}
       #     local-dir: ./dist/
-      #     server-dir: ${{ secrets.CPANEL_FTP_SERVER_DIR }} # e.g. /public_html/
+      #     server-dir: ${{ secrets.FTP_SERVER_DIR }} # e.g. /public_html/ or your web root
       #
       # Option B: SFTP/SSH (rsync) - preferred if available
       # - name: Deploy via SSH
       #   uses: easingthemes/ssh-deploy@main
       #   with:
-      #     SSH_PRIVATE_KEY: ${{ secrets.CPANEL_SSH_KEY }}
-      #     REMOTE_HOST: ${{ secrets.CPANEL_SSH_HOST }}
-      #     REMOTE_USER: ${{ secrets.CPANEL_SSH_USER }}
+      #     SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+      #     REMOTE_HOST: ${{ secrets.SSH_HOST }}
+      #     REMOTE_USER: ${{ secrets.SSH_USER }}
       #     SOURCE: "dist/"
-      #     TARGET: ${{ secrets.CPANEL_SSH_TARGET }} # e.g. /home/user/public_html/
+      #     TARGET: ${{ secrets.SSH_TARGET }} # e.g. /home/user/public_html/ or your web root
       # ------------------------------------------------------------------
