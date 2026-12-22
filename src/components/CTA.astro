@@ -16,12 +16,12 @@ const {
 } = Astro.props;
 ---
 
-<section class="relative overflow-hidden bg-primary py-16 sm:py-20 lg:py-24">
+<section class="relative overflow-hidden bg-cta py-16 sm:py-20 lg:py-24">
   <div class="mx-auto max-w-site px-4 text-center sm:px-6">
-    <h2 class="font-heading text-h2 font-bold uppercase text-primary-fg">
+    <h2 class="font-heading text-h2 font-bold uppercase text-cta-fg">
       {title}
     </h2>
-    <p class="mx-auto mt-4 max-w-xl text-primary-fg/80 leading-relaxed">
+    <p class="mx-auto mt-4 max-w-xl text-cta-muted leading-relaxed">
       {description}
     </p>
 
@@ -34,7 +34,7 @@ const {
       </a>
       <a
         href={`tel:${siteData.phoneForTel}`}
-        class="inline-flex min-h-11 items-center justify-center gap-2 rounded-md border-2 border-primary-fg/30 px-8 py-3 text-base font-bold text-primary-fg transition-colors hover:border-primary-fg hover:bg-primary-fg/10"
+        class="inline-flex min-h-11 items-center justify-center gap-2 rounded-md border-2 border-cta-fg/30 px-8 py-3 text-base font-bold text-cta-fg transition-colors hover:border-cta-fg hover:bg-cta-fg/10"
       >
         Call{" "}{siteData.phoneFormatted}
       </a>
