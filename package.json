@@ -2,7 +2,7 @@
   "name": "small-business-starter",
   "type": "module",
   "version": "2.0.0",
-  "description": "A minimal, fast, and fully customisable small-business website template built with Astro 7 and Tailwind v4. Edit one file to set up your entire site.",
+  "description": "AEST Uganda website (Astro 7 + Tailwind v4) with Sveltia CMS. Edit site content via /admin and content/data files.",
   "author": "",
   "license": "MIT",
   "keywords": [
@@ -30,8 +30,7 @@
     "test": "playwright test",
     "test:ui": "playwright test --ui",
     "test:perf": "playwright test tests/performance.spec.ts",
-    "test:report": "playwright show-report",
-    "cms": "decap-server"
+    "test:report": "playwright show-report"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.4",
@@ -43,7 +42,6 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.58.2",
-    "sharp": "^0.35.4",
-    "decap-server": "^3.5.0"
+    "sharp": "^0.35.4"
   }
 }

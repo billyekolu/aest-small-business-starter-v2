@@ -1,14 +1,20 @@
-local_backend: true
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+
+# Sveltia CMS configuration (migrated from Decap CMS).
+# Local development: run `pnpm dev` and open http://localhost:4321/admin/
+# Sveltia uses its own local workflow (no decap-server proxy needed).
 
 backend:
   name: github
   repo: billyekolu/aest-small-business-starter-v2
   branch: main
-  base_url: https://aest-decap-oauth.aestuganda.workers.dev
+  # Sveltia CMS Authenticator (Cloudflare Worker + GitHub App).
+  # 1) Register GitHub App + deploy: https://github.com/sveltia/sveltia-cms-auth
+  # 2) Set Worker env vars: GITHUB_CLIENT_ID, GITHUB_CLIENT_SECRET, ALLOWED_DOMAINS
+  #    ALLOWED_DOMAINS: aestuganda.com,www.aestuganda.com,localhost,cms.netlify.com
+  # 3) Replace base_url below with your deployed Worker URL.
+  base_url: https://YOUR-SVELTIA-CMS-AUTH-WORKER.workers.dev
   auth_endpoint: auth
-  # Production: deploy the Cloudflare Worker in tools/decap-oauth-worker/,
-  # then replace base_url with the deployed Worker URL.
-  # Local editing works via `pnpm cms` + `pnpm dev` (local_backend: true).
 
 media_folder: "public/images/uploads"
 public_folder: "/images/uploads"
@@ -151,7 +157,7 @@ collections:
                 field: { label: "Paragraph", name: "paragraph", widget: "text" }
 
   - name: "media"
-    label: "Media"
+    label: "Gallery & Videos"
     files:
       - name: "gallery"
         label: "Gallery Photos"
