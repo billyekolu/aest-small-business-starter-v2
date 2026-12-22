@@ -6,24 +6,28 @@ export default defineConfig({
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 2 : 0,
   workers: process.env.CI ? 1 : undefined,
-  reporter: [['html', { outputFolder: 'playwright-report', open: 'never' }]],
+  reporter: [['list'], ['html', { outputFolder: 'playwright-report', open: 'never' }]],
 
   use: {
-    baseURL: 'http://localhost:4321',
+    baseURL: process.env.PLAYWRIGHT_BASE_URL || 'http://127.0.0.1:4321',
     trace: 'on-first-retry',
   },
 
   projects: [
     {
-      name: 'chromium',
-      use: { ...devices['Desktop Chrome'] },
+      name: 'desktop-chromium',
+      use: { ...devices['Desktop Chrome'], channel: 'chrome' },
+    },
+    {
+      name: 'mobile-chromium',
+      use: { ...devices['Pixel 7'], channel: 'chrome' },
     },
   ],
 
   webServer: {
-    command: 'pnpm build && pnpm preview',
-    url: 'http://localhost:4321',
+    command: 'sh -c "pnpm exec astro preview stop >/dev/null 2>&1 || true; pnpm build && pnpm preview --host 127.0.0.1 --port 4321"',
+    url: 'http://127.0.0.1:4321',
     reuseExistingServer: !process.env.CI,
-    timeout: 120_000,
+    timeout: 180_000,
   },
 });
