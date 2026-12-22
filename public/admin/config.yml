@@ -182,7 +182,7 @@ collections:
             summary: "{{fields.title}}"
             fields:
               - { label: "Title", name: "title", widget: "string" }
-              - { label: "YouTube ID", name: "youtubeId", widget: "string", hint: "The ID from the YouTube URL (e.g. SkKAJQBUgZM)" }
+              - { label: "YouTube URL or ID", name: "youtubeId", widget: "string", hint: "Paste a full YouTube link or just the video ID (e.g. SkKAJQBUgZM)" }
 
   - name: "blog"
     label: "News"

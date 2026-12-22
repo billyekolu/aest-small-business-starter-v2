@@ -9,7 +9,40 @@ import { brand } from '../config/brand';
 import { galleryImages } from '../config/images';
 import videosData from '../data/videos.json';
 
-const videos = (videosData.items ?? []).filter((v) => v?.youtubeId);
+function getYouTubeId(input: string): string {
+  const value = (input || '').trim();
+  if (!value) return '';
+
+  // Raw ID (common YouTube ID format)
+  if (/^[A-Za-z0-9_-]{11}$/.test(value)) return value;
+
+  try {
+    const url = new URL(value);
+    const host = url.hostname.replace(/^www\./, '');
+
+    if (host === 'youtu.be') {
+      const id = url.pathname.split('/').filter(Boolean)[0] || '';
+      return /^[A-Za-z0-9_-]{11}$/.test(id) ? id : value;
+    }
+
+    if (host === 'youtube.com' || host === 'm.youtube.com' || host === 'youtube-nocookie.com') {
+      const v = url.searchParams.get('v');
+      if (v && /^[A-Za-z0-9_-]{11}$/.test(v)) return v;
+
+      const parts = url.pathname.split('/').filter(Boolean);
+      const marker = ['embed', 'shorts', 'live'].indexOf(parts[0]);
+      if (marker !== -1 && parts[1] && /^[A-Za-z0-9_-]{11}$/.test(parts[1])) return parts[1];
+    }
+  } catch {
+    // Not a URL; fall through
+  }
+
+  return value;
+}
+
+const videos = (videosData.items ?? [])
+  .map((v) => ({ ...v, youtubeId: getYouTubeId(v?.youtubeId || '') }))
+  .filter((v) => v.youtubeId);
 
 const INITIAL_PHOTOS = 9;
 ---
