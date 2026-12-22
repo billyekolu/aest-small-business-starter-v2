@@ -9,11 +9,10 @@ backend:
   repo: billyekolu/aest-small-business-starter-v2
   branch: main
   # Sveltia CMS Authenticator (Cloudflare Worker + GitHub App).
-  # 1) Register GitHub App + deploy: https://github.com/sveltia/sveltia-cms-auth
-  # 2) Set Worker env vars: GITHUB_CLIENT_ID, GITHUB_CLIENT_SECRET, ALLOWED_DOMAINS
-  #    ALLOWED_DOMAINS: aestuganda.com,www.aestuganda.com,localhost,cms.netlify.com
-  # 3) Replace base_url below with your deployed Worker URL.
-  base_url: https://YOUR-SVELTIA-CMS-AUTH-WORKER.workers.dev
+  # Setup reference: https://github.com/sveltia/sveltia-cms-auth
+  # Worker env vars: GITHUB_CLIENT_ID, GITHUB_CLIENT_SECRET, ALLOWED_DOMAINS
+  # ALLOWED_DOMAINS: aestuganda.com,www.aestuganda.com,localhost,cms.netlify.com
+  base_url: https://sveltia-cms-auth.aestuganda.workers.dev
   auth_endpoint: auth
 
 media_folder: "public/images/uploads"
