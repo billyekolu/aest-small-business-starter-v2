@@ -7,7 +7,7 @@ export const brand = {
   tagline: 'Cleaner Cooking for Every Home',
   description:
     'Improved cookstoves and charcoal briquettes for homes, schools and businesses.',
-  url: 'https://example.com',
+  url: 'https://www.aestuganda.com',
   locale: 'en_US',
   fonts: {
     body: 'Inter',

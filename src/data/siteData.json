@@ -2,7 +2,7 @@
   "name": "AEST",
   "tagline": "Cleaner Cooking for Every Home",
   "description": "Improved cookstoves and charcoal briquettes for homes, schools and businesses.",
-  "url": "https://example.com",
+  "url": "https://www.aestuganda.com",
   "locale": "en_US",
   "license": "",
   "email": "info@aestuganda.com",
@@ -35,7 +35,11 @@
   "socials": {
     "facebook": "",
     "instagram": "",
-    "google": ""
+    "youtube": "",
+    "x": "",
+    "linkedin": "",
+    "whatsapp": "",
+    "tiktok": ""
   },
   "nav": [
     {

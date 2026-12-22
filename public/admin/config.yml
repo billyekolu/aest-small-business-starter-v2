@@ -59,7 +59,11 @@ collections:
             fields:
               - { label: "Facebook", name: "facebook", widget: "string", required: false }
               - { label: "Instagram", name: "instagram", widget: "string", required: false }
-              - { label: "Google", name: "google", widget: "string", required: false }
+              - { label: "YouTube", name: "youtube", widget: "string", required: false }
+              - { label: "X (Twitter)", name: "x", widget: "string", required: false }
+              - { label: "LinkedIn", name: "linkedin", widget: "string", required: false }
+              - { label: "WhatsApp", name: "whatsapp", widget: "string", required: false }
+              - { label: "TikTok", name: "tiktok", widget: "string", required: false }
           - label: "Navigation"
             name: "nav"
             widget: "list"
