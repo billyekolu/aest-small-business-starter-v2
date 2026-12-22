@@ -1,14 +1,17 @@
 local_backend: true
 
 backend:
-  name: git-gateway
-  # Production: configure real repo + auth (do not commit secrets)
-  # name: github
-  # repo: <owner>/<repo>
-  # branch: main
+  name: github
+  repo: billyekolu/aest-small-business-starter-v2
+  branch: main
+  base_url: https://aest-decap-oauth.aestuganda.workers.dev
+  auth_endpoint: auth
+  # Production: deploy the Cloudflare Worker in tools/decap-oauth-worker/,
+  # then replace base_url with the deployed Worker URL.
+  # Local editing works via `pnpm cms` + `pnpm dev` (local_backend: true).
 
-media_folder: "src/assets/images/uploads"
-public_folder: "/assets/images/uploads"
+media_folder: "public/images/uploads"
+public_folder: "/images/uploads"
 
 collections:
   - name: "settings"
@@ -65,7 +68,7 @@ collections:
             fields:
               - { label: "Title", name: "title", widget: "string" }
               - { label: "Description", name: "description", widget: "text" }
-              - { label: "Image URL", name: "image", widget: "string", required: false }
+              - { label: "Image", name: "image", widget: "image", required: false }
               - { label: "Image Alt Text", name: "imageAlt", widget: "string", required: false }
           - label: "Gallery Reviews"
             name: "reviews"
@@ -83,13 +86,20 @@ collections:
                 name: "story"
                 widget: "list"
                 field: { label: "Paragraph", name: "paragraph", widget: "text" }
+              - { label: "Mission", name: "mission", widget: "text", required: false }
+              - { label: "Vision", name: "vision", widget: "text", required: false }
+              - label: "Values"
+                name: "values"
+                widget: "list"
+                required: false
+                field: { label: "Value", name: "value", widget: "string" }
               - label: "Team"
                 name: "team"
                 widget: "list"
                 fields:
                   - { label: "Name", name: "name", widget: "string" }
                   - { label: "Role", name: "role", widget: "string" }
-                  - { label: "Image URL/Path", name: "image", widget: "string" }
+                  - { label: "Image", name: "image", widget: "image" }
           - label: "Trust Indicators"
             name: "trustItems"
             widget: "list"
@@ -140,6 +150,36 @@ collections:
                 widget: "list"
                 field: { label: "Paragraph", name: "paragraph", widget: "text" }
 
+  - name: "media"
+    label: "Media"
+    files:
+      - name: "gallery"
+        label: "Gallery Photos"
+        file: "src/data/gallery.json"
+        format: "json"
+        media_folder: "public/images/uploads/gallery"
+        public_folder: "/images/uploads/gallery"
+        fields:
+          - label: "Photos"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.alt}}"
+            fields:
+              - { label: "Image", name: "src", widget: "image" }
+              - { label: "Alt text / Caption", name: "alt", widget: "string" }
+      - name: "videos"
+        label: "Videos"
+        file: "src/data/videos.json"
+        format: "json"
+        fields:
+          - label: "Videos"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "YouTube ID", name: "youtubeId", widget: "string", hint: "The ID from the YouTube URL (e.g. SkKAJQBUgZM)" }
+
   - name: "blog"
     label: "News"
     folder: "src/content/blog"
@@ -147,6 +187,8 @@ collections:
     extension: "md"
     format: "frontmatter"
     slug: "{{slug}}"
+    media_folder: "images"
+    public_folder: "./images"
     fields:
       - { label: "Title", name: "title", widget: "string" }
       - { label: "Description", name: "description", widget: "text" }

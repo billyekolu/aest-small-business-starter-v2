@@ -1,0 +1,7 @@
+name = "aest-decap-oauth"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+# Comma-separated origins allowed to use this OAuth proxy.
+ALLOWED_ORIGINS = "https://aestuganda.com,http://localhost:4321"

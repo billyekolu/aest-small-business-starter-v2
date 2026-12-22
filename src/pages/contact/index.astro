@@ -21,6 +21,7 @@ import { siteData } from "../../data/siteData";
     >
       <!-- Form -->
       <div class="lg:col-span-3">
+        {/*
         <h2 class="font-heading text-h2 font-bold uppercase text-text">
           Send us a message
         </h2>
@@ -28,6 +29,10 @@ import { siteData } from "../../data/siteData";
           Fill out the form below and we&rsquo;ll get back to you within one
           business day.
         </p>
+        */}
+
+        {/*
+          Previous Netlify contact form (kept for reference/future use):
 
         <form
           name="contact"
@@ -107,6 +112,17 @@ import { siteData } from "../../data/siteData";
             Send Message
           </button>
         </form>
+        */}
+
+        <iframe data-tally-src="https://tally.so/embed/Nq0XAQ?alignLeft=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="589" frameborder="0" marginheight="0" marginwidth="0" title="Send us a message"></iframe>
+        <script is:inline>
+          function initTallyEmbed() {
+            var d=document,w="https://tally.so/widgets/embed.js",v=function(){"undefined"!=typeof Tally?Tally.loadEmbeds():d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach((function(e){try{/^https?:$/.test(new URL(e.dataset.tallySrc,d.baseURI).protocol)&&(e.src=e.dataset.tallySrc)}catch(r){}}))};
+            if("undefined"!=typeof Tally)v();else if(d.querySelector('script[src="'+w+'"]')==null){var s=d.createElement("script");s.src=w,s.onload=v,s.onerror=v,d.body.appendChild(s);}
+          }
+          initTallyEmbed();
+          document.addEventListener('astro:page-load', initTallyEmbed);
+        </script>
       </div>
 
       <!-- Contact info sidebar -->

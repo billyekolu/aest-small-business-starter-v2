@@ -20,11 +20,11 @@
   "hours": [
     {
       "days": "Monday - Friday",
-      "time": "7:00 AM - 6:00 PM"
+      "time": "8:00 AM - 5:00 PM"
     },
     {
       "days": "Saturday",
-      "time": "8:00 AM - 2:00 PM"
+      "time": "Closed"
     },
     {
       "days": "Sunday",
@@ -153,8 +153,10 @@
   ],
   "about": {
     "story": [
-      "What started as a one-person operation has grown into a trusted local team. For over 15 years, we've served homeowners and businesses with reliable, high-quality work — and we plan to keep doing just that for decades to come.",
-      "Every member of our crew is licensed, insured, and background-checked. We treat your property with the same care we'd give our own, and we stand behind every job with a satisfaction guarantee."
+      "AEST was founded in June 2012 in response to the increasing scarcity of firewood and wood charcoal in Uganda, and the need for clean sustainable alternative sources of cooking fuel.",
+      "The enterprise aims to eradicate over dependence on wood fuel in Uganda by making organic charcoal for cooking from agricultural waste as an alternative to wood fuel among households and institutions in urban and peri urban areas in Eastern Uganda.",
+      "We make and distribute cost-cutting, energy-efficient and environmentally friendly charcoal briquettes and improved cook stoves.",
+      "AEST work seeks to promote women’s equality in our communities by giving them better working solutions and offering them equal social and economic growth opportunities."
     ],
     "team": [
       {
@@ -187,6 +189,15 @@
         "role": "Office Assistant",
         "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80"
       }
+    ],
+    "mission": "To increase the usage of affordable clean cooking solutions for low-income households and institutions that meet customer and environmental needs in North-eastern Uganda.",
+    "vision": "To be a leading provider of clean and affordable cooking solutions in North-eastern Uganda.",
+    "values": [
+      "Environmental Protection",
+      "Team Work",
+      "Partnership",
+      "Accountability",
+      "Gender Equality"
     ]
   },
   "trustItems": [

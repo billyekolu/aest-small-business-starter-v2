@@ -10,6 +10,7 @@ interface Props {
   images?: GalleryImage[];
   ctaLabel?: string;
   ctaHref?: string;
+  limit?: number;
 }
 
 const {
@@ -19,7 +20,10 @@ const {
   images = defaultImages,
   ctaLabel = "See more of our work",
   ctaHref = "/gallery",
+  limit,
 } = Astro.props;
+
+const displayImages = typeof limit === 'number' ? images.slice(0, limit) : images;
 ---
 
 <section class="py-section">
@@ -36,7 +40,7 @@ const {
 
     <div class="grid grid-cols-1 gap-3 sm:gap-4 md:grid-cols-2 lg:grid-cols-3">
       {
-        images.map(({ src, alt }, idx) => (
+        displayImages.map(({ src, alt }, idx) => (
           <button
             type="button"
             class="group relative overflow-hidden rounded-lg aspect-4/3 bg-surface cursor-pointer text-left"
@@ -51,16 +55,29 @@ const {
               data-skeleton
             />
 
-            <Image
-              src={src}
-              alt={alt}
-              width={600}
-              height={450}
-              loading="lazy"
-              decoding="async"
-              class="relative size-full object-cover opacity-0 transition-all duration-300 group-hover:scale-105"
-              data-gallery-img
-            />
+            {typeof src === 'string' ? (
+              <img
+                src={src}
+                alt={alt}
+                width={600}
+                height={450}
+                loading="lazy"
+                decoding="async"
+                class="relative size-full object-cover opacity-0 transition-all duration-300 group-hover:scale-105"
+                data-gallery-img
+              />
+            ) : (
+              <Image
+                src={src}
+                alt={alt}
+                width={600}
+                height={450}
+                loading="lazy"
+                decoding="async"
+                class="relative size-full object-cover opacity-0 transition-all duration-300 group-hover:scale-105"
+                data-gallery-img
+              />
+            )}
 
             {/* Error fallback — revealed by JS when src fails to load */}
             <div
