@@ -10,13 +10,9 @@ backend:
   branch: main
   # Sveltia CMS Additions (Cloudflare Worker + Durable Object) for username/password user management.
   # Setup: https://sveltiacms.app/en/docs/additions/setup
-  # 1) Deploy Additions Worker (name suggestion: aest-sveltia-additions) and set ADMIN_SECRET
-  # 2) Turn on Worker Production URL in Cloudflare
-  # 3) Replace base_url below with the deployed Additions Worker URL
-  # 4) Open /admin/, use "Use Admin Secret" to run setup wizard (creates admin + GitHub App)
-  # 5) Add localhost/aestuganda.com domains in Additions Administration settings
+  # Worker: aest-sveltia-additions
   auth_type: additions
-  base_url: https://YOUR-SVELTIA-ADDITIONS-WORKER.workers.dev
+  base_url: https://sveltia-cms-additions.aestuganda.workers.dev
 
 media_folder: "public/images/uploads"
 public_folder: "/images/uploads"
