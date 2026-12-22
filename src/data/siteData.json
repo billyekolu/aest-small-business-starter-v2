@@ -67,49 +67,49 @@
     {
       "title": "Household Stoves",
       "description": "Made for the family kitchen. They use less charcoal than a traditional stove.",
-      "image": "https://images.unsplash.com/photo-1772567732969-c1506edf80a0?w=600&q=80",
+      "image": "/images/products/household-stoves.jpg",
       "imageAlt": "Household stove"
     },
     {
       "title": "Institutional Stoves",
       "description": "Built for schools, hospitals and other places that cook for large numbers every day.",
-      "image": "https://images.unsplash.com/photo-1523413363574-c30aa1c2a516?w=600&q=80",
+      "image": "/images/products/institutional-stoves.jpg",
       "imageAlt": "Institutional stove"
     },
     {
       "title": "Brooder Stoves",
       "description": "Our brooder stoves help poultry farmers keep the brooder house comfortably heated.",
-      "image": "https://images.unsplash.com/photo-1761166518480-49279513d65f?w=600&q=80",
+      "image": "/images/products/brooder-stoves.jpg",
       "imageAlt": "Brooder stove"
     },
     {
       "title": "Stick Charcoal Briquettes",
       "description": "Our long briquettes stack neatly and work well for everyday cooking.",
-      "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=600&q=80",
+      "image": "/images/products/stick-charcoal-briquettes.jpg",
       "imageAlt": "Stick charcoal briquettes"
     },
     {
       "title": "Honeycomb Charcoal Briquettes",
       "description": "Made for brooding chicks in our brooder stoves.",
-      "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80",
+      "image": "/images/products/honeycomb-charcoal-briquettes.jpg",
       "imageAlt": "Honeycomb charcoal briquettes"
     },
     {
       "title": "Pillow Charcoal Briquettes",
       "description": "Small and easy to handle. Add just as many as the meal needs.",
-      "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&q=80",
+      "image": "/images/products/pillow-charcoal-briquettes.jpg",
       "imageAlt": "Pillow charcoal briquettes"
     },
     {
       "title": "Firelighters",
       "description": "A simple way to light your charcoal or briquettes quickly.",
-      "image": "https://images.unsplash.com/photo-1772567732969-c1506edf80a0?w=600&q=80",
+      "image": "/images/products/firelighters.jpg",
       "imageAlt": "Firelighters"
     },
     {
       "title": "Trainings",
       "description": "Practical, hands-on trainings and sensitisation. Suited to community groups, schools and organisations. Contact us to arrange a session.",
-      "image": "https://images.unsplash.com/photo-1523413363574-c30aa1c2a516?w=600&q=80",
+      "image": "/images/products/trainings.jpg",
       "imageAlt": "Training session"
     }
   ],
@@ -162,32 +162,32 @@
       {
         "name": "Ikalany Betty",
         "role": "Founder and CEO",
-        "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=80"
+        "image": "/images/team/betty-ikalany.jpg"
       },
       {
         "name": "Helen Acuku",
         "role": "Co-founder and Research & Development Officer",
-        "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&q=80"
+        "image": "/images/team/helen-acuku.jpg"
       },
       {
         "name": "Enos Obicho",
         "role": "Accountant",
-        "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80"
+        "image": "/images/team/enos-obicho.jpg"
       },
       {
         "name": "Opolot Simon Peter",
         "role": "Operations Manager",
-        "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=80"
+        "image": "/images/team/opolot-simon-peter.jpg"
       },
       {
         "name": "Omoja Innocent",
         "role": "Transport Officer",
-        "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&q=80"
+        "image": "/images/team/omoja-innocent.jpg"
       },
       {
         "name": "Acen Veronica",
         "role": "Office Assistant",
-        "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80"
+        "image": "/images/team/acen-veronica.jpg"
       }
     ],
     "mission": "To increase the usage of affordable clean cooking solutions for low-income households and institutions that meet customer and environmental needs in North-eastern Uganda.",

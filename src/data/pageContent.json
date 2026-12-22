@@ -5,8 +5,8 @@
     "description": "Improved cookstoves and charcoal briquettes for homes, schools and businesses.",
     "ctaLabel": "Contact Us",
     "secondaryLabel": "Our Products",
-    "image": "",
-    "imageAlt": "AEST clean cooking products"
+    "image": "/images/site/hero.jpg",
+    "imageAlt": "AEST staff amongst improved cookstoves"
   },
   "home": {
     "servicesTopper": "What We Do",
@@ -23,8 +23,8 @@
       "Jobs and income for the community"
     ],
     "aboutCtaLabel": "Read Our Story",
-    "aboutImage": "",
-    "aboutImageAlt": "AEST team and products",
+    "aboutImage": "/images/site/home-about.jpg",
+    "aboutImageAlt": "AEST cookstove production team",
     "galleryTopper": "Our Work",
     "galleryHeading": "Examples of our work",
     "galleryDescription": "Here's a look at what we make and where it's used.",
@@ -44,10 +44,10 @@
     "whyUsTopper": "Why Us",
     "whyUsHeading": "Our Core Values",
     "whyUsBody": "From day one, we've built our reputation on doing the work right, showing up on time, and treating every home like our own. These are the values we bring to every single job.",
-    "fullWidthImage1": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1600&q=80",
-    "fullWidthImage1Alt": "The AEST team at work",
-    "fullWidthImage2": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1600&q=80",
-    "fullWidthImage2Alt": "AEST team collaboration",
+    "fullWidthImage1": "/images/site/about-wide-1.jpg",
+    "fullWidthImage1Alt": "AEST production team",
+    "fullWidthImage2": "/images/site/about-wide-2.jpg",
+    "fullWidthImage2Alt": "AEST charcoal briquette production team",
     "teamTopper": "Our Team",
     "teamHeading": "The people behind the work"
   },

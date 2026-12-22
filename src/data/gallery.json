@@ -1,28 +1,428 @@
 {
   "items": [
     {
-      "src": "https://images.unsplash.com/photo-1772567732969-c1506edf80a0?w=600&q=80",
-      "alt": "Completed kitchen renovation"
+      "src": "/images/gallery/aest-acuku-hellen-20261207-0146.jpg",
+      "alt": "AEST acuku hellen"
     },
     {
-      "src": "https://images.unsplash.com/photo-1523413363574-c30aa1c2a516?w=600&q=80",
-      "alt": "Bathroom remodel with modern fixtures"
+      "src": "/images/gallery/aest-educating-women-in-community-session-20130103-0111.jpg",
+      "alt": "AEST educating women in community session"
     },
     {
-      "src": "https://images.unsplash.com/photo-1761166518480-49279513d65f?w=600&q=80",
-      "alt": "Fresh landscaping and walkway installation"
+      "src": "/images/gallery/aest-female-staff-bent-over-scooping-biochar-into-basin-with-hands-20130126-0092.jpg",
+      "alt": "AEST female staff bent over scooping biochar into basin with hands"
     },
     {
-      "src": "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=600&q=80",
-      "alt": "Interior painting and trim work"
+      "src": "/images/gallery/aest-female-staff-each-carrying-stick-briquettes-standing-among-drying-racks-20130111-0127.jpg",
+      "alt": "AEST female staff each carrying stick briquettes standing among drying racks"
     },
     {
-      "src": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80",
-      "alt": "Electrical panel upgrade"
+      "src": "/images/gallery/aest-female-staff-filling-biochar-drum-with-groundnut-shells-as-others-look-on-20130111-0125.jpg",
+      "alt": "AEST female staff filling biochar drum with groundnut shells as others look on"
     },
     {
-      "src": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&q=80",
-      "alt": "Deck construction and staining"
+      "src": "/images/gallery/aest-female-staff-member-laying-stick-charcoal-briquettes-to-lie-on-tarpaulin-20130130-0097.jpg",
+      "alt": "AEST female staff member laying stick charcoal briquettes to lie on tarpaulin"
+    },
+    {
+      "src": "/images/gallery/aest-female-staff-member-sieving-biochar.jpg",
+      "alt": "AEST female staff member sieving biochar"
+    },
+    {
+      "src": "/images/gallery/aest-founder-and-ceo-ikalany-betty-20261207-0133.jpg",
+      "alt": "AEST founder and ceo ikalany betty"
+    },
+    {
+      "src": "/images/gallery/aest-honeycomb-briquettes-20261207-0110.jpg",
+      "alt": "AEST honeycomb briquettes"
+    },
+    {
+      "src": "/images/gallery/aest-improved-cookstoves-being-loaded-on-autorickshaw-20120225-0114.jpg",
+      "alt": "AEST improved cookstoves being loaded on autorickshaw"
+    },
+    {
+      "src": "/images/gallery/aest-improved-cookstoves-on-autorickshaw-20120225-0115.jpg",
+      "alt": "AEST improved cookstoves on autorickshaw"
+    },
+    {
+      "src": "/images/gallery/aest-improved-cookstoves-on-autorickshaw-20120225-0116.jpg",
+      "alt": "AEST improved cookstoves on autorickshaw"
+    },
+    {
+      "src": "/images/gallery/aest-microentreprenuers-and-authorised-distrbutors-20261207-0119.jpg",
+      "alt": "AEST microentreprenuers and authorised distrbutors"
+    },
+    {
+      "src": "/images/gallery/aest-staff-acen-veronica-20261207-0146.jpg",
+      "alt": "AEST staff acen veronica"
+    },
+    {
+      "src": "/images/gallery/aest-staff-amongst-aest-improved-cookstoves-20261207-0096.jpg",
+      "alt": "AEST staff amongst AEST improved cookstoves"
+    },
+    {
+      "src": "/images/gallery/aest-staff-enos-obicho-20261207-0146.jpg",
+      "alt": "AEST staff enos obicho"
+    },
+    {
+      "src": "/images/gallery/aest-staff-female-inspecting-biochar-drum-20130126-0090.jpg",
+      "alt": "AEST staff female inspecting biochar drum"
+    },
+    {
+      "src": "/images/gallery/aest-staff-female-inspecting-biochar-drum-20130126-0091.jpg",
+      "alt": "AEST staff female inspecting biochar drum"
+    },
+    {
+      "src": "/images/gallery/aest-staff-holding-stick-charcoal-briquettes-infront-of-drying-racks-20261207-0152.jpg",
+      "alt": "AEST staff holding stick charcoal briquettes infront of drying racks"
+    },
+    {
+      "src": "/images/gallery/aest-staff-in-front-of-banner-and-aest-products-20160615-0099.jpg",
+      "alt": "AEST staff in front of banner and AEST products"
+    },
+    {
+      "src": "/images/gallery/aest-staff-members-each-holding-stick-charcoal-briquettes-20130109-0150.jpg",
+      "alt": "AEST staff members each holding stick charcoal briquettes"
+    },
+    {
+      "src": "/images/gallery/aest-staff-omoja-innocent-20261207-0146.jpg",
+      "alt": "AEST staff omoja innocent"
+    },
+    {
+      "src": "/images/gallery/aest-staff-posing-while-carrying-aest-improved-cookstoves-20261207-0153.jpg",
+      "alt": "AEST staff posing while carrying AEST improved cookstoves"
+    },
+    {
+      "src": "/images/gallery/aest-staff-posing-with-community-after-session-20151030-0122.jpg",
+      "alt": "AEST staff posing with community after session"
+    },
+    {
+      "src": "/images/gallery/aest-staff-worker-filling-bags-with-groundnut-shells-20120526-0104.jpg",
+      "alt": "AEST staff worker filling bags with groundnut shells"
+    },
+    {
+      "src": "/images/gallery/aest-staff-worker-laying-stick-charcoal-briquettes-to-dry-on-tarpaulin-20120526-0102.jpg",
+      "alt": "AEST staff worker laying stick charcoal briquettes to dry on tarpaulin"
+    },
+    {
+      "src": "/images/gallery/aest-staff-worker-laying-stick-charcoal-briquettes-to-dry-on-tarpaulin-20130527-0088.jpg",
+      "alt": "AEST staff worker laying stick charcoal briquettes to dry on tarpaulin"
+    },
+    {
+      "src": "/images/gallery/aest-teaching-women-to-make-charcoal-briquettes-20261207-0155.jpg",
+      "alt": "AEST teaching women to make charcoal briquettes"
+    },
+    {
+      "src": "/images/gallery/aest-woman-putting-groundnut-shells-into-biochar-drum-20261207-0129.jpg",
+      "alt": "AEST woman putting groundnut shells into biochar drum"
+    },
+    {
+      "src": "/images/gallery/aest-production-team.jpg",
+      "alt": "AEST production team"
+    },
+    {
+      "src": "/images/gallery/aest-staff-in-community-session-educating-women.jpg",
+      "alt": "AEST staff in community session educating women"
+    },
+    {
+      "src": "/images/gallery/aest-staff-in-front-of-stoves-briquettes-banner-for-street-marketing-and-community-education-session.jpg",
+      "alt": "AEST staff in front of stoves briquettes banner for street marketing and community education session"
+    },
+    {
+      "src": "/images/gallery/aest-warehouse-with-sacks-of-briquettes.jpg",
+      "alt": "AEST warehouse with sacks of briquettes"
+    },
+    {
+      "src": "/images/gallery/aest-women-staff-carrying-aest-cookstoves.jpg",
+      "alt": "AEST women staff carrying AEST cookstoves"
+    },
+    {
+      "src": "/images/gallery/agnes-microentrepreneur-with-aest-cookstove-she-distributes.jpg",
+      "alt": "Agnes microentrepreneur with AEST cookstove she distributes"
+    },
+    {
+      "src": "/images/gallery/authorised-distributors-of-aest-standing-in-front-of-products.jpg",
+      "alt": "Authorised distributors of AEST standing in front of products"
+    },
+    {
+      "src": "/images/gallery/bags-of-10kg-aest-stick-charcoal-briquettes-20180801-0118.jpg",
+      "alt": "Bags of 10kg AEST stick charcoal briquettes"
+    },
+    {
+      "src": "/images/gallery/bags-of-charcoal-dust-being-offloaded-by-two-men-and-a-lorry-20130225-0085.jpg",
+      "alt": "Bags of charcoal dust being offloaded by two men and a lorry"
+    },
+    {
+      "src": "/images/gallery/bags-of-charcoal-dust-being-offloaded-by-two-men-and-a-lorry-20130225-0086.jpg",
+      "alt": "Bags of charcoal dust being offloaded by two men and a lorry"
+    },
+    {
+      "src": "/images/gallery/biochar-drums.jpg",
+      "alt": "Biochar drums"
+    },
+    {
+      "src": "/images/gallery/bodaboda-rider-ferrying-briquettes-in-a-sack.jpg",
+      "alt": "Bodaboda rider ferrying briquettes in a sack"
+    },
+    {
+      "src": "/images/gallery/brooder-stove-1.jpg",
+      "alt": "Brooder stove 1"
+    },
+    {
+      "src": "/images/gallery/brooder-stove-2.jpg",
+      "alt": "Brooder stove 2"
+    },
+    {
+      "src": "/images/gallery/brooder-stove-3.jpg",
+      "alt": "Brooder stove 3"
+    },
+    {
+      "src": "/images/gallery/brooder-stove-4.jpg",
+      "alt": "Brooder stove 4"
+    },
+    {
+      "src": "/images/gallery/brooder-stove-5.jpg",
+      "alt": "Brooder stove 5"
+    },
+    {
+      "src": "/images/gallery/charcoal-briquettes-in-10kg-sacks-in-aest-warehouse-20261207-0124.jpg",
+      "alt": "Charcoal briquettes in 10kg sacks in AEST warehouse"
+    },
+    {
+      "src": "/images/gallery/charcoal-stick-briquettes-on-drying-racks-20261207-0123.jpg",
+      "alt": "Charcoal stick briquettes on drying racks"
+    },
+    {
+      "src": "/images/gallery/charcoal-briquette-production-team.jpg",
+      "alt": "Charcoal briquette production team"
+    },
+    {
+      "src": "/images/gallery/charcoal-briquettes-in-10-kg-sacks.jpg",
+      "alt": "Charcoal briquettes in 10 kg sacks"
+    },
+    {
+      "src": "/images/gallery/clay-liners-on-floor-in-aest-warehouse-20120224-0113.jpg",
+      "alt": "Clay liners on floor in AEST warehouse"
+    },
+    {
+      "src": "/images/gallery/community-participants-taking-group-photo-with-aest-staff.jpg",
+      "alt": "Community participants taking group photo with AEST staff"
+    },
+    {
+      "src": "/images/gallery/cookstove-production-team.jpg",
+      "alt": "Cookstove production team"
+    },
+    {
+      "src": "/images/gallery/cylindrical-and-pellet-firelighters-2.jpg",
+      "alt": "Cylindrical and pellet firelighters 2"
+    },
+    {
+      "src": "/images/gallery/cylindrical-and-pellet-firelighters-3.jpg",
+      "alt": "Cylindrical and pellet firelighters 3"
+    },
+    {
+      "src": "/images/gallery/cylindrical-and-pellet-firelighters.jpg",
+      "alt": "Cylindrical and pellet firelighters"
+    },
+    {
+      "src": "/images/gallery/cylindrical-firelighters-1.jpg",
+      "alt": "Cylindrical firelighters 1"
+    },
+    {
+      "src": "/images/gallery/cylindrical-firelighters-2.jpg",
+      "alt": "Cylindrical firelighters 2"
+    },
+    {
+      "src": "/images/gallery/female-authorised-distributor-and-microentreprenuer-standing-with-aest-improved-cookstove-in-hand-besides-sign-20130418-0100.jpg",
+      "alt": "Female authorised distributor and microentreprenuer standing with AEST improved cookstove in hand besides sign"
+    },
+    {
+      "src": "/images/gallery/female-aest-staff-posing-infront-of-drying-charcoal-briquettes.jpg",
+      "alt": "Female AEST staff posing infront of drying charcoal briquettes"
+    },
+    {
+      "src": "/images/gallery/finished-aest-stoves-on-auto-rickshaw.jpg",
+      "alt": "Finished AEST stoves on auto rickshaw"
+    },
+    {
+      "src": "/images/gallery/four-biochar-drums-alight-20130516-0087.jpg",
+      "alt": "Four biochar drums alight"
+    },
+    {
+      "src": "/images/gallery/glowing-hot-charcoal-briquettes-in-testing-container.jpg",
+      "alt": "Glowing hot charcoal briquettes in testing container"
+    },
+    {
+      "src": "/images/gallery/institutional-stove-1.jpg",
+      "alt": "Institutional stove 1"
+    },
+    {
+      "src": "/images/gallery/institutional-stove-2.jpg",
+      "alt": "Institutional stove 2"
+    },
+    {
+      "src": "/images/gallery/institutional-stove-3.jpg",
+      "alt": "Institutional stove 3"
+    },
+    {
+      "src": "/images/gallery/mit-students-and-aest-staff-mixing-biochar-by-handmixing-20261207-0121.jpg",
+      "alt": "MIT students and AEST staff mixing biochar by handmixing"
+    },
+    {
+      "src": "/images/gallery/mit-students-building-a-solar-thermal-collector.jpg",
+      "alt": "MIT students building a solar thermal collector"
+    },
+    {
+      "src": "/images/gallery/mit-students-with-aest-workers-mixing-charcoal-dust-by-hand.jpg",
+      "alt": "MIT students with AEST workers mixing charcoal dust by hand"
+    },
+    {
+      "src": "/images/gallery/motorcycle-taxi-operator-carrying-a-bag-of-charcoal-briquettes-20130527-0089.jpg",
+      "alt": "Motorcycle taxi operator carrying a bag of charcoal briquettes"
+    },
+    {
+      "src": "/images/gallery/outer-casing-of-improved-cookstoves-being-made-20120226-0117.jpg",
+      "alt": "Outer casing of improved cookstoves being made"
+    },
+    {
+      "src": "/images/gallery/pile-of-groundnut-shells.jpg",
+      "alt": "Pile of groundnut shells"
+    },
+    {
+      "src": "/images/gallery/portrait-of-opolot-simon-peter.jpg",
+      "alt": "Portrait of opolot simon peter"
+    },
+    {
+      "src": "/images/gallery/racks-of-clay-liners-in-aest-warehouse-20120224-0112.jpg",
+      "alt": "Racks of clay liners in AEST warehouse"
+    },
+    {
+      "src": "/images/gallery/raw-clay-stove-liners-on-the-floor.jpg",
+      "alt": "Raw clay stove liners on the floor"
+    },
+    {
+      "src": "/images/gallery/rows-of-honeycomb-briquettes.jpg",
+      "alt": "Rows of honeycomb briquettes"
+    },
+    {
+      "src": "/images/gallery/squatting-worker-putting-stick-briquettes-to-dry-onto-tarpaulin.jpg",
+      "alt": "Squatting worker putting stick briquettes to dry onto tarpaulin"
+    },
+    {
+      "src": "/images/gallery/stacked-aluminium-shells-and-covers-for-aest-stoves.jpg",
+      "alt": "Stacked aluminium shells and covers for AEST stoves"
+    },
+    {
+      "src": "/images/gallery/standing-worker-putting-stick-briquettes-to-dry-onto-tarpaulin.jpg",
+      "alt": "Standing worker putting stick briquettes to dry onto tarpaulin"
+    },
+    {
+      "src": "/images/gallery/stick-charcoal-briquettes-on-wire-mesh-racks-to-dry.jpg",
+      "alt": "Stick charcoal briquettes on wire mesh racks to dry"
+    },
+    {
+      "src": "/images/gallery/stove-training.jpg",
+      "alt": "Stove training"
+    },
+    {
+      "src": "/images/gallery/three-aest-staff-female-workers-carrying-improved-cookstoves-20130109-0128.jpg",
+      "alt": "Three AEST staff female workers carrying improved cookstoves"
+    },
+    {
+      "src": "/images/gallery/trainees-putting-groundnut-husks-in-charring-drum-during-carbonation-training.jpg",
+      "alt": "Trainees putting groundnut husks in charring drum during carbonation training"
+    },
+    {
+      "src": "/images/gallery/two-aest-female-staff-workers-laying-stick-charcoal-briquettes-to-lie-on-drying-racks-20130109-0126.jpg",
+      "alt": "Two AEST female staff workers laying stick charcoal briquettes to lie on drying racks"
+    },
+    {
+      "src": "/images/gallery/two-boys-at-mit-aest-innovation-camp-20190524-0140.jpg",
+      "alt": "Two boys at MIT AEST innovation camp"
+    },
+    {
+      "src": "/images/gallery/two-female-aest-staff-mixing-biochar-with-hands-20130126-0093.jpg",
+      "alt": "Two female AEST staff mixing biochar with hands"
+    },
+    {
+      "src": "/images/gallery/two-girls-marking-wood-pieces-during-aest-mit-innovation-camp-20130116-0136.jpg",
+      "alt": "Two girls marking wood pieces during AEST MIT innovation camp"
+    },
+    {
+      "src": "/images/gallery/two-male-aest-staff-extruding-stick-charcoal-briquette-from-machine-20130130-0098.jpg",
+      "alt": "Two male AEST staff extruding stick charcoal briquette from machine"
+    },
+    {
+      "src": "/images/gallery/two-women-packing-clay-liners-into-aest-improved-cookstoves-20261207-0154.jpg",
+      "alt": "Two women packing clay liners into AEST improved cookstoves"
+    },
+    {
+      "src": "/images/gallery/woman-putting-charcoal-stick-briquettes-on-drying-rack-20261207-0108.jpg",
+      "alt": "Woman putting charcoal stick briquettes on drying rack"
+    },
+    {
+      "src": "/images/gallery/woman-and-children-selling-aest-briquettes.jpg",
+      "alt": "Woman and children selling AEST briquettes"
+    },
+    {
+      "src": "/images/gallery/women-involment.jpg",
+      "alt": "Women involment"
+    },
+    {
+      "src": "/images/gallery/worker-collecting-charcoal-dust-from-pile.jpg",
+      "alt": "Worker collecting charcoal dust from pile"
+    },
+    {
+      "src": "/images/gallery/worker-inspecting-biochar-2.jpg",
+      "alt": "Worker inspecting biochar 2"
+    },
+    {
+      "src": "/images/gallery/worker-inspecting-biochar-drums-1.jpg",
+      "alt": "Worker inspecting biochar drums 1"
+    },
+    {
+      "src": "/images/gallery/worker-laying-briquettes-to-dry.jpg",
+      "alt": "Worker laying briquettes to dry"
+    },
+    {
+      "src": "/images/gallery/worker-putting-charcoal-briquettes-to-dry-on-wire-mesh-racks.jpg",
+      "alt": "Worker putting charcoal briquettes to dry on wire mesh racks"
+    },
+    {
+      "src": "/images/gallery/worker-putting-groundnut-shells-into-sack.jpg",
+      "alt": "Worker putting groundnut shells into sack"
+    },
+    {
+      "src": "/images/gallery/worker-sieving-charcoal-dust.jpg",
+      "alt": "Worker sieving charcoal dust"
+    },
+    {
+      "src": "/images/gallery/workers-extruding-charcoal-briquettes-from-machine.jpg",
+      "alt": "Workers extruding charcoal briquettes from machine"
+    },
+    {
+      "src": "/images/gallery/workers-making-briquettes-with-a-machine.jpg",
+      "alt": "Workers making briquettes with a machine"
+    },
+    {
+      "src": "/images/gallery/workers-offloading-charcoal-dust-1.jpg",
+      "alt": "Workers offloading charcoal dust 1"
+    },
+    {
+      "src": "/images/gallery/workers-putting-briquettes-to-dry-on-wire-mesh-racks.jpg",
+      "alt": "Workers putting briquettes to dry on wire mesh racks"
+    },
+    {
+      "src": "/images/gallery/workers-putting-finished-aest-stoves-onto-auto-rickshaw.jpg",
+      "alt": "Workers putting finished AEST stoves onto auto rickshaw"
+    },
+    {
+      "src": "/images/gallery/workers-spreading-charcoal-dust-onto-tarpaulin.jpg",
+      "alt": "Workers spreading charcoal dust onto tarpaulin"
+    },
+    {
+      "src": "/images/gallery/workers-with-finished-aest-cookstives-ready-for-market.jpg",
+      "alt": "Workers with finished AEST cookstives ready for market"
     }
   ]
 }
