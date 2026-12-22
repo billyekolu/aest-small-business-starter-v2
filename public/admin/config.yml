@@ -31,7 +31,7 @@ collections:
           - { label: "Description", name: "description", widget: "text" }
           - { label: "Website URL", name: "url", widget: "string" }
           - { label: "Locale", name: "locale", widget: "string" }
-          - { label: "License / Contractor Number", name: "license", widget: "string", required: false }
+          - { label: "Licence / Contractor Number", name: "license", widget: "string", required: false }
           - { label: "Email", name: "email", widget: "string" }
           - { label: "Phone (for tel link)", name: "phoneForTel", widget: "string" }
           - { label: "Phone (formatted)", name: "phoneFormatted", widget: "string" }
