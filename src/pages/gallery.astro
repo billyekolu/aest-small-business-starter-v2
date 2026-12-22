@@ -126,10 +126,10 @@ const pc = pageContent.galleryPage;
       ) : (
         <div class="grid grid-cols-1 gap-6 lg:grid-cols-2">
           {videos.map((video) => (
-            <div class="overflow-hidden rounded-lg border border-border bg-background shadow-sm">
+            <div class="overflow-hidden rounded-md">
               <button
                 type="button"
-                class="group relative aspect-video w-full bg-dark cursor-pointer"
+                class="group relative block aspect-video w-full bg-dark cursor-pointer"
                 data-video-embed={video.youtubeId}
                 aria-label={`Play video: ${video.title}`}
               >
