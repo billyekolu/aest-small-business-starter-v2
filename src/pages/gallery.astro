@@ -67,7 +67,13 @@ const pc = pageContent.galleryPage;
 
       <div id="photos-grid" class="grid grid-cols-1 gap-3 sm:gap-4 md:grid-cols-2 lg:grid-cols-3">
         {galleryImages.map(({ src, alt }, index) => (
-          <div class:list={['group relative overflow-hidden rounded-lg aspect-4/3 bg-surface', index >= INITIAL_PHOTOS && 'hidden']} data-photo-item>
+          <button
+            type="button"
+            class:list={['group relative overflow-hidden rounded-lg aspect-4/3 bg-surface cursor-pointer text-left', index >= INITIAL_PHOTOS && 'hidden']}
+            data-photo-item
+            data-gallery-index={index}
+            aria-label={`View full image: ${alt}`}
+          >
             {typeof src === 'string' ? (
               <img
                 src={src}
@@ -77,6 +83,7 @@ const pc = pageContent.galleryPage;
                 loading="lazy"
                 decoding="async"
                 class="size-full object-cover transition-transform duration-300 group-hover:scale-105"
+                data-gallery-img
               />
             ) : (
               <Image
@@ -87,14 +94,37 @@ const pc = pageContent.galleryPage;
                 loading="lazy"
                 decoding="async"
                 class="size-full object-cover transition-transform duration-300 group-hover:scale-105"
+                data-gallery-img
               />
             )}
             <div class="absolute inset-0 flex items-end bg-linear-to-t from-dark/60 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100">
               <p class="p-3 text-sm font-medium text-white sm:p-4">{alt}</p>
             </div>
-          </div>
+          </button>
         ))}
       </div>
+
+      <dialog
+        id="gallery-lightbox"
+        class="fixed inset-0 z-50 m-0 h-dvh w-dvw max-h-none max-w-none bg-dark/95 backdrop:bg-dark/80 open:flex open:items-center open:justify-center"
+        aria-label="Image gallery lightbox"
+      >
+        <div class="relative flex h-full w-full items-center justify-center">
+          <button type="button" id="gallery-close" class="absolute right-3 top-3 z-10 flex size-11 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-white/20 sm:right-5 sm:top-5" aria-label="Close lightbox">
+            <svg class="size-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 18 6M6 6l12 12"/></svg>
+          </button>
+          <button type="button" id="gallery-prev" class="absolute left-2 z-10 flex size-11 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-white/20 sm:left-5" aria-label="Previous image">
+            <svg class="size-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m15 19-7-7 7-7"/></svg>
+          </button>
+          <figure class="flex max-h-[85dvh] max-w-[92vw] flex-col items-center px-12 sm:px-16">
+            <img id="gallery-lightbox-img" src="" alt="" class="max-h-[75dvh] w-auto max-w-full rounded-lg object-contain" />
+            <figcaption id="gallery-lightbox-caption" class="mt-3 text-center text-sm text-white/85"></figcaption>
+          </figure>
+          <button type="button" id="gallery-next" class="absolute right-2 z-10 flex size-11 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-white/20 sm:right-5" aria-label="Next image">
+            <svg class="size-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7"/></svg>
+          </button>
+        </div>
+      </dialog>
 
       {galleryImages.length > INITIAL_PHOTOS && (
         <div class="mt-10 text-center">
@@ -131,6 +161,7 @@ const pc = pageContent.galleryPage;
                 type="button"
                 class="group relative block aspect-video w-full bg-dark cursor-pointer"
                 data-video-embed={video.youtubeId}
+                data-video-title={video.title}
                 aria-label={`Play video: ${video.title}`}
               >
                 <img
@@ -152,6 +183,21 @@ const pc = pageContent.galleryPage;
           ))}
         </div>
       )}
+
+      <dialog
+        id="video-lightbox"
+        class="fixed inset-0 z-50 m-0 h-dvh w-dvw max-h-none max-w-none bg-dark/95 backdrop:bg-dark/80 open:flex open:items-center open:justify-center"
+        aria-label="Video lightbox"
+      >
+        <div class="relative flex h-full w-full items-center justify-center p-4 sm:p-8">
+          <button type="button" id="video-close" class="absolute right-3 top-3 z-10 flex size-11 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-white/20 sm:right-5 sm:top-5" aria-label="Close video">
+            <svg class="size-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 18 6M6 6l12 12"/></svg>
+          </button>
+          <div class="aspect-video w-full max-w-5xl overflow-hidden rounded-sm bg-black shadow-2xl">
+            <iframe id="video-lightbox-frame" class="size-full" src="" title="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+      </dialog>
     </div>
   </section>
 
@@ -185,27 +231,86 @@ const pc = pageContent.galleryPage;
     update();
   }
 
+  function initPhotoLightbox() {
+    const dialog = document.getElementById('gallery-lightbox') as HTMLDialogElement | null;
+    const dialogImg = document.getElementById('gallery-lightbox-img') as HTMLImageElement | null;
+    const caption = document.getElementById('gallery-lightbox-caption');
+    const closeBtn = document.getElementById('gallery-close');
+    const prevBtn = document.getElementById('gallery-prev');
+    const nextBtn = document.getElementById('gallery-next');
+    const items = Array.from(document.querySelectorAll<HTMLElement>('[data-photo-item]'));
+    if (!dialog || !dialogImg || !caption || !items.length) return;
+    if (dialog.dataset.bound === 'true') return;
+    dialog.dataset.bound = 'true';
+
+    let current = 0;
+    const getImg = (el: HTMLElement) => el.querySelector('img');
+    const show = (index: number) => {
+      current = (index + items.length) % items.length;
+      const img = getImg(items[current]);
+      if (!img) return;
+      dialogImg.src = img.currentSrc || img.src;
+      dialogImg.alt = img.alt || '';
+      caption.textContent = img.alt || '';
+    };
+
+    items.forEach((item, index) => {
+      if (item.dataset.lightboxBound === 'true') return;
+      item.dataset.lightboxBound = 'true';
+      item.addEventListener('click', () => {
+        show(index);
+        dialog.showModal();
+      });
+    });
+
+    closeBtn?.addEventListener('click', () => dialog.close());
+    prevBtn?.addEventListener('click', () => show(current - 1));
+    nextBtn?.addEventListener('click', () => show(current + 1));
+    dialog.addEventListener('click', (e) => {
+      if (e.target === dialog) dialog.close();
+    });
+    dialog.addEventListener('keydown', (e) => {
+      if (!dialog.open) return;
+      if (e.key === 'ArrowLeft') { e.preventDefault(); show(current - 1); }
+      if (e.key === 'ArrowRight') { e.preventDefault(); show(current + 1); }
+    });
+  }
+
   function initVideoEmbeds() {
+    const dialog = document.getElementById('video-lightbox') as HTMLDialogElement | null;
+    const frame = document.getElementById('video-lightbox-frame') as HTMLIFrameElement | null;
+    const closeBtn = document.getElementById('video-close');
+    if (!dialog || !frame) return;
+
+    const close = () => {
+      dialog.close();
+      frame.src = '';
+      frame.title = '';
+    };
+
+    if (dialog.dataset.bound !== 'true') {
+      dialog.dataset.bound = 'true';
+      closeBtn?.addEventListener('click', close);
+      dialog.addEventListener('click', (e) => { if (e.target === dialog) close(); });
+      dialog.addEventListener('close', () => { frame.src = ''; });
+    }
+
     document.querySelectorAll<HTMLButtonElement>('[data-video-embed]').forEach((button) => {
       if (button.dataset.bound === 'true') return;
       button.dataset.bound = 'true';
       button.addEventListener('click', () => {
         const id = button.dataset.videoEmbed;
         if (!id) return;
-        const iframe = document.createElement('iframe');
-        iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1`;
-        iframe.title = button.getAttribute('aria-label')?.replace(/^Play video:\s*/, '') || 'Video';
-        iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-        iframe.setAttribute('allowfullscreen', '');
-        iframe.referrerPolicy = 'strict-origin-when-cross-origin';
-        iframe.className = 'size-full';
-        button.replaceWith(iframe);
+        frame.title = button.dataset.videoTitle || 'Video';
+        frame.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
+        dialog.showModal();
       });
     });
   }
 
   function initGalleryPage() {
     initLoadMorePhotos();
+    initPhotoLightbox();
     initVideoEmbeds();
   }
 
