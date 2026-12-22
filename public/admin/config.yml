@@ -8,12 +8,11 @@ backend:
   name: github
   repo: billyekolu/aest-small-business-starter-v2
   branch: main
-  # Sveltia CMS Authenticator (Cloudflare Worker + GitHub App).
-  # Setup reference: https://github.com/sveltia/sveltia-cms-auth
-  # Worker env vars: GITHUB_CLIENT_ID, GITHUB_CLIENT_SECRET, ALLOWED_DOMAINS
-  # ALLOWED_DOMAINS: aestuganda.com,www.aestuganda.com,localhost,cms.netlify.com
-  base_url: https://sveltia-cms-auth.aestuganda.workers.dev
-  auth_endpoint: auth
+  # Sveltia CMS Additions (Cloudflare Worker + Durable Object) for username/password user management.
+  # Setup: https://sveltiacms.app/en/docs/additions/setup
+  # Worker: aest-sveltia-additions
+  auth_type: additions
+  base_url: https://sveltia-cms-additions.aestuganda.workers.dev
 
 media_folder: "public/images/uploads"
 public_folder: "/images/uploads"

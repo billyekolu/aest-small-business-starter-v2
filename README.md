@@ -17,33 +17,23 @@ pnpm preview
 pnpm test     # Playwright (requires browsers installed)
 ```
 
-## CMS (Sveltia CMS)
+## CMS (Sveltia CMS + Additions)
 The CMS is served at `/admin/` and manages content in this GitHub repo.
 
-### Local editing
-```bash
-pnpm dev
-```
-Open `http://localhost:4321/admin/`.
+### Auth / user management (Sveltia CMS Additions)
+Configured for **Sveltia CMS Additions** (`auth_type: additions`) to support admin-managed username/password accounts (no GitHub account required for editors).
 
-Sveltia CMS uses its own local workflow (no `decap-server` proxy). For GitHub-backed editing, sign in with a GitHub account/token as configured in Sveltia CMS.
+Setup (official): https://sveltiacms.app/en/docs/additions/setup
 
-### Production auth (Sveltia CMS Authenticator)
-This project is configured to use **Sveltia CMS Authenticator** (Cloudflare Worker + GitHub App) for GitHub backend auth.
+1. Deploy Sveltia CMS Additions Worker (Cloudflare) and set `ADMIN_SECRET` (keep private).
+2. Turn on the Worker Production URL.
+3. Set `backend.base_url` in `public/admin/config.yml` to the Additions Worker URL.
+4. Open `/admin/` -> **Use Admin Secret** -> run setup wizard (creates first admin + GitHub App + installs on this repo).
+5. In CMS Administration, add allowed domains (`aestuganda.com`, `www.aestuganda.com`, `localhost`) and create editor/viewer users.
 
-1. Register a GitHub App and deploy the authenticator:
-   - https://github.com/sveltia/sveltia-cms-auth
-2. Set Worker environment variables:
-   - `GITHUB_CLIENT_ID`
-   - `GITHUB_CLIENT_SECRET` (secret)
-   - `ALLOWED_DOMAINS` = `aestuganda.com,www.aestuganda.com,localhost,cms.netlify.com`
-3. Install the GitHub App on this repo (`billyekolu/aest-small-business-starter-v2`) with permissions:
-   - Contents: Read & write
-   - Metadata: Read
-   - Pull requests: Read & write
-4. Update `public/admin/config.yml` `backend.base_url` with your Worker URL.
-
-The previous Decap OAuth worker is kept in `tools/decap-oauth-worker/` for reference/rollback during migration.
+Notes:
+- Keep secrets in Cloudflare/GitHub only (never in repo/chat).
+- The old Sveltia Authenticator worker/app and `tools/decap-oauth-worker/` are kept for rollback until Additions is verified.
 
 ## CMS-managed content
 - `src/data/siteData.json` — business info, nav, products, reviews, about/team, footer
