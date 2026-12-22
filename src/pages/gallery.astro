@@ -127,16 +127,28 @@ const pc = pageContent.galleryPage;
         <div class="grid grid-cols-1 gap-6 lg:grid-cols-2">
           {videos.map((video) => (
             <div class="overflow-hidden rounded-lg border border-border bg-background shadow-sm">
-              <div class="aspect-video bg-dark">
-                <iframe
-                  src={`https://www.youtube-nocookie.com/embed/${video.youtubeId}`}
-                  title={video.title}
+              <button
+                type="button"
+                class="group relative aspect-video w-full bg-dark cursor-pointer"
+                data-video-embed={video.youtubeId}
+                aria-label={`Play video: ${video.title}`}
+              >
+                <img
+                  src={`https://i.ytimg.com/vi/${video.youtubeId}/hqdefault.jpg`}
+                  alt={video.title}
                   loading="lazy"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  referrerpolicy="strict-origin-when-cross-origin"
-                  allowfullscreen
-                  class="size-full"
-                ></iframe>
+                  decoding="async"
+                  class="size-full object-cover"
+                />
+                <div class="absolute inset-0 bg-dark/20 transition-colors group-hover:bg-dark/35" aria-hidden="true"></div>
+                <span class="absolute inset-0 flex items-center justify-center" aria-hidden="true">
+                  <span class="flex h-14 w-20 items-center justify-center rounded-xl bg-[#ff0000] text-white shadow-lg transition-transform group-hover:scale-105">
+                    <svg class="ml-1 h-6 w-6" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                  </span>
+                </span>
+              </button>
+              <div class="p-4">
+                <p class="font-heading text-base font-semibold text-text">{video.title}</p>
               </div>
             </div>
           ))}
@@ -175,5 +187,29 @@ const pc = pageContent.galleryPage;
     update();
   }
 
-  document.addEventListener('astro:page-load', initLoadMorePhotos);
+  function initVideoEmbeds() {
+    document.querySelectorAll<HTMLButtonElement>('[data-video-embed]').forEach((button) => {
+      if (button.dataset.bound === 'true') return;
+      button.dataset.bound = 'true';
+      button.addEventListener('click', () => {
+        const id = button.dataset.videoEmbed;
+        if (!id) return;
+        const iframe = document.createElement('iframe');
+        iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1`;
+        iframe.title = button.getAttribute('aria-label')?.replace(/^Play video:\s*/, '') || 'Video';
+        iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+        iframe.setAttribute('allowfullscreen', '');
+        iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+        iframe.className = 'size-full';
+        button.replaceWith(iframe);
+      });
+    });
+  }
+
+  function initGalleryPage() {
+    initLoadMorePhotos();
+    initVideoEmbeds();
+  }
+
+  document.addEventListener('astro:page-load', initGalleryPage);
 </script>

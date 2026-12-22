@@ -41,7 +41,8 @@ const INITIAL_POSTS = 9;
                         alt={post.data.imageAlt || post.data.title}
                         width={600}
                         height={338}
-                        loading="lazy"
+                        loading={index < 3 ? 'eager' : 'lazy'}
+                        fetchpriority={index === 0 ? 'high' : 'auto'}
                         decoding="async"
                         class="size-full object-cover transition-transform duration-300 group-hover:scale-105"
                       />
