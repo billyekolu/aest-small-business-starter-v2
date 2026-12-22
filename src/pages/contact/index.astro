@@ -115,7 +115,7 @@ import pageContent from "../../data/pageContent.json";
         </form>
         */}
 
-        <iframe data-tally-src="https://tally.so/embed/Nq0XAQ?alignLeft=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="589" frameborder="0" marginheight="0" marginwidth="0" title="Send us a message"></iframe>
+        <iframe data-tally-src="https://tally.so/embed/Nq0XAQ?alignLeft=1&transparentBackground=1&dynamicHeight=1" loading="eager" width="100%" height="589" frameborder="0" marginheight="0" marginwidth="0" title="Send us a message"></iframe>
         <script is:inline>
           function initTallyEmbed() {
             var d=document,w="https://tally.so/widgets/embed.js",v=function(){"undefined"!=typeof Tally?Tally.loadEmbeds():d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach((function(e){try{/^https?:$/.test(new URL(e.dataset.tallySrc,d.baseURI).protocol)&&(e.src=e.dataset.tallySrc)}catch(r){}}))};
@@ -150,23 +150,24 @@ import pageContent from "../../data/pageContent.json";
 
         <div>
           <h3 class="font-heading text-lg font-semibold text-text">Visit Us</h3>
-          <a
-            href={siteData.address.mapLink}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="mt-1 block text-text-muted transition-colors hover:text-text"
-          >
-            {siteData.address.lineOne}<br />
-            {
-              siteData.address.lineTwo && (
-                <>
-                  {siteData.address.lineTwo}
-                  <br />
-                </>
-              )
-            }
-            {siteData.address.city}{siteData.address.state ? `, ${siteData.address.state}` : ''}{siteData.address.zip ? ` ${siteData.address.zip}` : ''}{!siteData.address.state && !siteData.address.zip && siteData.address.country ? `, ${siteData.address.country}` : ''}
-          </a>
+          {siteData.address.mapLink ? (
+            <a
+              href={siteData.address.mapLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-1 block text-text-muted transition-colors hover:text-text"
+            >
+              {siteData.address.lineOne}<br />
+              {siteData.address.lineTwo && (<>{siteData.address.lineTwo}<br /></>)}
+              {siteData.address.city}{siteData.address.state ? `, ${siteData.address.state}` : ''}{siteData.address.zip ? ` ${siteData.address.zip}` : ''}{!siteData.address.state && !siteData.address.zip && siteData.address.country ? `, ${siteData.address.country}` : ''}
+            </a>
+          ) : (
+            <p class="mt-1 block text-text-muted">
+              {siteData.address.lineOne}<br />
+              {siteData.address.lineTwo && (<>{siteData.address.lineTwo}<br /></>)}
+              {siteData.address.city}{siteData.address.state ? `, ${siteData.address.state}` : ''}{siteData.address.zip ? ` ${siteData.address.zip}` : ''}{!siteData.address.state && !siteData.address.zip && siteData.address.country ? `, ${siteData.address.country}` : ''}
+            </p>
+          )}
         </div>
 
         <div>
