@@ -104,6 +104,7 @@ collections:
                   - { label: "Name", name: "name", widget: "string" }
                   - { label: "Role", name: "role", widget: "string" }
                   - { label: "Image", name: "image", widget: "image" }
+                  - { label: "Image Position", name: "imagePosition", widget: "string", required: false, hint: "CSS object-position (e.g. center 20% to show more top)" }
           - label: "Trust Indicators"
             name: "trustItems"
             widget: "list"

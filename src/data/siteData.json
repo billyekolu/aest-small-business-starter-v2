@@ -162,32 +162,38 @@
       {
         "name": "Ikalany Betty",
         "role": "Founder and CEO",
-        "image": "/images/team/betty-ikalany.jpg"
+        "image": "/images/team/betty-ikalany.jpg",
+        "imagePosition": "center 20%"
       },
       {
         "name": "Helen Acuku",
         "role": "Co-founder and Research & Development Officer",
-        "image": "/images/team/helen-acuku.jpg"
+        "image": "/images/team/helen-acuku.jpg",
+        "imagePosition": "center center"
       },
       {
         "name": "Enos Obicho",
         "role": "Accountant",
-        "image": "/images/team/enos-obicho.jpg"
+        "image": "/images/team/enos-obicho.jpg",
+        "imagePosition": "center 20%"
       },
       {
         "name": "Opolot Simon Peter",
         "role": "Operations Manager",
-        "image": "/images/team/opolot-simon-peter.jpg"
+        "image": "/images/team/opolot-simon-peter.jpg",
+        "imagePosition": "center center"
       },
       {
         "name": "Omoja Innocent",
         "role": "Transport Officer",
-        "image": "/images/team/omoja-innocent.jpg"
+        "image": "/images/team/omoja-innocent.jpg",
+        "imagePosition": "center 20%"
       },
       {
         "name": "Acen Veronica",
         "role": "Office Assistant",
-        "image": "/images/team/acen-veronica.jpg"
+        "image": "/images/team/acen-veronica.jpg",
+        "imagePosition": "center 20%"
       }
     ],
     "mission": "To increase the usage of affordable clean cooking solutions for low-income households and institutions that meet customer and environmental needs in North-eastern Uganda.",

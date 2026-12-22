@@ -89,7 +89,7 @@ const pc = pageContent.aboutPage;
       </div>
 
       <div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
-        {about.team.map(({ name, role, image }) => (
+        {about.team.map(({ name, role, image, imagePosition }) => (
           <div class="overflow-hidden rounded-lg bg-background shadow-sm">
             {typeof image === 'string' ? (
               <img
@@ -99,6 +99,7 @@ const pc = pageContent.aboutPage;
                 height={400}
                 loading="lazy"
                 class="aspect-square w-full object-cover"
+                style={`object-position: ${imagePosition || 'center center'};`}
               />
             ) : (
               <Image
@@ -108,6 +109,7 @@ const pc = pageContent.aboutPage;
                 height={400}
                 loading="lazy"
                 class="aspect-square w-full object-cover"
+                style={`object-position: ${imagePosition || 'center center'};`}
               />
             )}
             <div class="p-5">
