@@ -67,49 +67,49 @@
     {
       "title": "Household Stoves",
       "description": "Made for the family kitchen. They use less charcoal than a traditional stove. Available in small, medium and large sizes.",
-      "image": "/images/products/household-stoves.jpg",
+      "image": "/images/products/household-stoves.webp",
       "imageAlt": "Household stove"
     },
     {
       "title": "Institutional Stoves",
       "description": "Built for schools, hospitals and other places that cook for large numbers every day.",
-      "image": "/images/products/institutional-stoves.jpg",
+      "image": "/images/products/institutional-stoves.webp",
       "imageAlt": "Institutional stove"
     },
     {
       "title": "Brooder Stoves",
       "description": "Our brooder stoves help poultry farmers keep the brooder house comfortably heated.",
-      "image": "/images/products/brooder-stoves.jpg",
+      "image": "/images/products/brooder-stoves.webp",
       "imageAlt": "Brooder stove"
     },
     {
       "title": "Stick Charcoal Briquettes",
       "description": "Our long briquettes stack neatly and work well for everyday cooking.",
-      "image": "/images/products/stick-charcoal-briquettes.jpg",
+      "image": "/images/products/stick-charcoal-briquettes.webp",
       "imageAlt": "Stick charcoal briquettes"
     },
     {
       "title": "Honeycomb Charcoal Briquettes",
       "description": "Made for brooding chicks in our brooder stoves.",
-      "image": "/images/products/honeycomb-charcoal-briquettes.jpg",
+      "image": "/images/products/honeycomb-charcoal-briquettes.webp",
       "imageAlt": "Honeycomb charcoal briquettes"
     },
     {
       "title": "Pillow Charcoal Briquettes",
       "description": "Small and easy to handle. Add just as many as the meal needs.",
-      "image": "/images/products/pillow-charcoal-briquettes.jpg",
+      "image": "/images/products/pillow-charcoal-briquettes.webp",
       "imageAlt": "Pillow charcoal briquettes"
     },
     {
       "title": "Firelighters",
       "description": "A simple way to light your charcoal or briquettes quickly.",
-      "image": "/images/products/firelighters.jpg",
+      "image": "/images/products/firelighters.webp",
       "imageAlt": "Firelighters"
     },
     {
       "title": "Trainings",
       "description": "Practical, hands-on trainings and sensitisation. Suited to community groups, schools and organisations. Contact us to arrange a session.",
-      "image": "/images/products/trainings.jpg",
+      "image": "/images/products/trainings.webp",
       "imageAlt": "Training session"
     }
   ],
@@ -162,37 +162,37 @@
       {
         "name": "Ikalany Betty",
         "role": "Founder and CEO",
-        "image": "/images/team/betty-ikalany.jpg",
+        "image": "/images/team/betty-ikalany.webp",
         "imagePosition": "center 20%"
       },
       {
         "name": "Helen Acuku",
         "role": "Co-founder and Research & Development Officer",
-        "image": "/images/team/helen-acuku.jpg",
+        "image": "/images/team/helen-acuku.webp",
         "imagePosition": "center center"
       },
       {
         "name": "Enos Obicho",
         "role": "Accountant",
-        "image": "/images/team/enos-obicho.jpg",
+        "image": "/images/team/enos-obicho.webp",
         "imagePosition": "center 20%"
       },
       {
         "name": "Opolot Simon Peter",
         "role": "Operations Manager",
-        "image": "/images/team/opolot-simon-peter.jpg",
+        "image": "/images/team/opolot-simon-peter.webp",
         "imagePosition": "center center"
       },
       {
         "name": "Omoja Innocent",
         "role": "Transport Officer",
-        "image": "/images/team/omoja-innocent.jpg",
+        "image": "/images/team/omoja-innocent.webp",
         "imagePosition": "center 20%"
       },
       {
         "name": "Acen Veronica",
         "role": "Office Assistant",
-        "image": "/images/team/acen-veronica.jpg",
+        "image": "/images/team/acen-veronica.webp",
         "imagePosition": "center 15%"
       }
     ],

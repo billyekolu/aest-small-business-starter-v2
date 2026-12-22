@@ -4,55 +4,55 @@
   "items": [
     {
       "name": "Mercy Corps",
-      "logo": "/images/partners/mercy-corps.png"
+      "logo": "/images/partners/mercy-corps.webp"
     },
     {
       "name": "Ministry of Water and Environment",
-      "logo": "/images/partners/mwe.jpg"
+      "logo": "/images/partners/mwe.webp"
     },
     {
       "name": "NEMA",
-      "logo": "/images/partners/nema.jpg"
+      "logo": "/images/partners/nema.webp"
     },
     {
       "name": "Eileen Fisher",
-      "logo": "/images/partners/eileen-fisher.jpg"
+      "logo": "/images/partners/eileen-fisher.webp"
     },
     {
       "name": "Global Alliance for Clean Cookstoves",
-      "logo": "/images/partners/global-alliance-clean-cookstoves.png"
+      "logo": "/images/partners/global-alliance-clean-cookstoves.webp"
     },
     {
       "name": "Harvest Fuel Initiative",
-      "logo": "/images/partners/harvest-fuel-initiative.png"
+      "logo": "/images/partners/harvest-fuel-initiative.webp"
     },
     {
       "name": "International Development Innovation Network",
-      "logo": "/images/partners/idin.png"
+      "logo": "/images/partners/idin.webp"
     },
     {
       "name": "MIT D-Lab",
-      "logo": "/images/partners/mit-dlab.png"
+      "logo": "/images/partners/mit-dlab.webp"
     },
     {
       "name": "The New York Forum Africa",
-      "logo": "/images/partners/new-york-forum-africa.jpg"
+      "logo": "/images/partners/new-york-forum-africa.webp"
     },
     {
       "name": "SEED",
-      "logo": "/images/partners/seed.png"
+      "logo": "/images/partners/seed.webp"
     },
     {
       "name": "SEForum",
-      "logo": "/images/partners/seforum.png"
+      "logo": "/images/partners/seforum.webp"
     },
     {
       "name": "Soroti City",
-      "logo": "/images/partners/soroti-city.png"
+      "logo": "/images/partners/soroti-city.webp"
     },
     {
       "name": "USAID / UC Davis",
-      "logo": "/images/partners/usaid-ucdavis.png"
+      "logo": "/images/partners/usaid-ucdavis.webp"
     }
   ]
 }

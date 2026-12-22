@@ -77,11 +77,19 @@ const { footerNav } = siteData;
             </a>
           </li>
           <li>
-            <a href={siteData.address.mapLink} target="_blank" rel="noopener noreferrer" class="transition-colors hover:text-footer-heading">
-              {siteData.address.lineOne}<br />
-              {siteData.address.lineTwo && <>{siteData.address.lineTwo}<br /></>}
-              {siteData.address.city}{siteData.address.state ? `, ${siteData.address.state}` : ''}{siteData.address.zip ? ` ${siteData.address.zip}` : ''}{!siteData.address.state && !siteData.address.zip && siteData.address.country ? `, ${siteData.address.country}` : ''}
-            </a>
+            {siteData.address.mapLink ? (
+              <a href={siteData.address.mapLink} target="_blank" rel="noopener noreferrer" class="transition-colors hover:text-footer-heading">
+                {siteData.address.lineOne}<br />
+                {siteData.address.lineTwo && <>{siteData.address.lineTwo}<br /></>}
+                {siteData.address.city}{siteData.address.state ? `, ${siteData.address.state}` : ''}{siteData.address.zip ? ` ${siteData.address.zip}` : ''}{!siteData.address.state && !siteData.address.zip && siteData.address.country ? `, ${siteData.address.country}` : ''}
+              </a>
+            ) : (
+              <span>
+                {siteData.address.lineOne}<br />
+                {siteData.address.lineTwo && <>{siteData.address.lineTwo}<br /></>}
+                {siteData.address.city}{siteData.address.state ? `, ${siteData.address.state}` : ''}{siteData.address.zip ? ` ${siteData.address.zip}` : ''}{!siteData.address.state && !siteData.address.zip && siteData.address.country ? `, ${siteData.address.country}` : ''}
+              </span>
+            )}
           </li>
         </ul>
       </div>
