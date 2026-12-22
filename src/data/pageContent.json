@@ -1,0 +1,69 @@
+{
+  "hero": {
+    "topper": "",
+    "heading": "Cleaner Cooking for Every Home",
+    "description": "Improved cookstoves and charcoal briquettes for homes, schools and businesses.",
+    "ctaLabel": "Contact Us",
+    "secondaryLabel": "Our Products",
+    "image": "",
+    "imageAlt": "AEST clean cooking products"
+  },
+  "home": {
+    "servicesTopper": "What We Do",
+    "servicesHeading": "Our Products",
+    "servicesDescription": "Affordable, cleaner cooking solutions for homes and institutions.",
+    "aboutTopper": "Who We Are",
+    "aboutHeading": "Clean Energy Led By Women",
+    "aboutBody": [
+      "By 2012, firewood and charcoal were getting harder to find across Uganda. We founded AEST in June that year to give families and institutions affordable energy-efficient charcoal briquettes and improved cookstoves."
+    ],
+    "aboutBenefits": [
+      "Fuel made from agricultural waste",
+      "Stoves designed to save fuel",
+      "Jobs and income for the community"
+    ],
+    "aboutCtaLabel": "Read Our Story",
+    "aboutImage": "",
+    "aboutImageAlt": "AEST team and products",
+    "galleryTopper": "Our Work",
+    "galleryHeading": "Examples of our work",
+    "galleryDescription": "Here's a look at what we make and where it's used.",
+    "galleryCtaLabel": "See more of our work"
+  },
+  "cta": {
+    "title": "Ready to get started?",
+    "description": "Tell us what you need and we'll help you find the right fit.",
+    "buttonText": "Contact Us"
+  },
+  "aboutPage": {
+    "bannerTitle": "Our Story",
+    "storyTopper": "Our Story",
+    "storyHeading": "The AEST Story",
+    "missionHeading": "Our Mission",
+    "visionHeading": "Our Vision",
+    "whyUsTopper": "Why Us",
+    "whyUsHeading": "Our Core Values",
+    "whyUsBody": "From day one, we've built our reputation on doing the work right, showing up on time, and treating every home like our own. These are the values we bring to every single job.",
+    "fullWidthImage1": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1600&q=80",
+    "fullWidthImage1Alt": "The AEST team at work",
+    "fullWidthImage2": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1600&q=80",
+    "fullWidthImage2Alt": "AEST team collaboration",
+    "teamTopper": "Our Team",
+    "teamHeading": "The people behind the work"
+  },
+  "productsPage": {
+    "bannerTitle": "Our Products",
+    "heading": "What we offer",
+    "description": "Here's a look at the products we offer."
+  },
+  "galleryPage": {
+    "bannerTitle": "Media Gallery",
+    "photosHeading": "Photos",
+    "photosDescription": "A look at our work, products, and community.",
+    "videosHeading": "Videos",
+    "videosDescription": "Watch our story and see our impact in action."
+  },
+  "contactPage": {
+    "bannerTitle": "Contact Us"
+  }
+}

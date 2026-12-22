@@ -1,5 +1,6 @@
 ---
 import { siteData } from '../data/siteData';
+import pageContent from '../data/pageContent.json';
 
 interface ServiceItem {
   title: string;
@@ -15,9 +16,9 @@ interface Props {
 }
 
 const {
-  topper = 'What We Do',
-  heading = 'Our Products',
-  description = 'From routine maintenance to complex projects, we deliver quality workmanship with honest pricing.',
+  topper = pageContent.home?.servicesTopper || 'What We Do',
+  heading = pageContent.home?.servicesHeading || 'Our Products',
+  description = pageContent.home?.servicesDescription || 'From routine maintenance to complex projects, we deliver quality workmanship with honest pricing.',
   services = siteData.services.map((s) => ({ ...s, href: '/products' })),
 } = Astro.props;
 ---

@@ -1,5 +1,6 @@
 ---
 import { siteData } from '../data/siteData';
+import pageContent from '../data/pageContent.json';
 
 interface Props {
   title?: string;
@@ -9,9 +10,9 @@ interface Props {
 }
 
 const {
-  title = 'Ready to get started?',
-  description = "Tell us what you need and we'll help you find the right fit.",
-  buttonText = 'Contact Us',
+  title = pageContent.cta?.title || 'Ready to get started?',
+  description = pageContent.cta?.description || "Tell us what you need and we'll help you find the right fit.",
+  buttonText = pageContent.cta?.buttonText || 'Contact Us',
   buttonHref = '/contact',
 } = Astro.props;
 ---

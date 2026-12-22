@@ -1,7 +1,8 @@
 ---
 import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
-import { aboutImage as localAboutImage } from '../config/images';
+import { aboutImage as configAboutImage, aboutImageAlt } from '../config/images';
+import pageContent from '../data/pageContent.json';
 
 const PLACEHOLDER = 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=900&q=80';
 
@@ -16,22 +17,39 @@ interface Props {
   imageAlt?: string;
 }
 
+const toStringList = (value: unknown): string[] => {
+  if (!Array.isArray(value)) return [];
+  return value
+    .map((item) => {
+      if (typeof item === 'string') return item;
+      if (item && typeof item === 'object') {
+        const obj = item as Record<string, unknown>;
+        return String(obj.paragraph ?? obj.benefit ?? obj.value ?? obj.text ?? '');
+      }
+      return '';
+    })
+    .filter((s) => s.trim().length > 0);
+};
+
+const cmsBody = toStringList(pageContent.home?.aboutBody);
+const cmsBenefits = toStringList(pageContent.home?.aboutBenefits);
+
 const {
-  topper = 'Who We Are',
-  heading = 'Trusted by homeowners for over 15 years',
-  body = [
-    'We\'re a locally owned and operated business dedicated to delivering honest, dependable service to our community. Our team of licensed professionals takes pride in every job — big or small.',
-    'From day one, we\'ve built our reputation on doing the work right, showing up on time, and treating every home like our own.',
+  topper = pageContent.home?.aboutTopper || 'Who We Are',
+  heading = pageContent.home?.aboutHeading || 'Trusted by homeowners for over 15 years',
+  body = cmsBody.length ? cmsBody : [
+    "We're a locally owned and operated business dedicated to delivering honest, dependable service to our community. Our team of licensed professionals takes pride in every job — big or small.",
+    "From day one, we've built our reputation on doing the work right, showing up on time, and treating every home like our own.",
   ],
-  benefits = [
+  benefits = cmsBenefits.length ? cmsBenefits : [
     'Background-checked, licensed professionals',
     'Upfront pricing with no hidden fees',
     'Satisfaction guaranteed on every project',
   ],
-  ctaLabel = 'More About Us',
+  ctaLabel = pageContent.home?.aboutCtaLabel || 'More About Us',
   ctaHref = '/about',
-  imageSrc = localAboutImage ?? PLACEHOLDER,
-  imageAlt = 'Friendly professional team on a job site',
+  imageSrc = configAboutImage ?? PLACEHOLDER,
+  imageAlt = aboutImageAlt || 'AEST team and products',
 } = Astro.props;
 ---
 
@@ -40,15 +58,27 @@ const {
 
     <!-- Image -->
     <div class="overflow-hidden rounded-lg shadow-lg">
-      <Image
-        src={imageSrc}
-        alt={imageAlt}
-        width={700}
-        height={525}
-        loading="lazy"
-        decoding="async"
-        class="size-full object-cover"
-      />
+      {typeof imageSrc === 'string' ? (
+        <img
+          src={imageSrc}
+          alt={imageAlt}
+          width={700}
+          height={525}
+          loading="lazy"
+          decoding="async"
+          class="size-full object-cover"
+        />
+      ) : (
+        <Image
+          src={imageSrc}
+          alt={imageAlt}
+          width={700}
+          height={525}
+          loading="lazy"
+          decoding="async"
+          class="size-full object-cover"
+        />
+      )}
     </div>
 
     <!-- Content -->

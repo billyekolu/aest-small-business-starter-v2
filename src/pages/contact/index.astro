@@ -5,6 +5,7 @@ import Footer from "../../components/Footer.astro";
 import Banner from "../../components/Banner.astro";
 import { brand } from "../../config/brand";
 import { siteData } from "../../data/siteData";
+import pageContent from "../../data/pageContent.json";
 ---
 
 <BaseLayout
@@ -13,7 +14,7 @@ import { siteData } from "../../data/siteData";
 >
   <Header slot="header" />
 
-  <Banner title="Contact Us" />
+  <Banner title={pageContent.contactPage?.bannerTitle || 'Contact Us'} />
 
   <section class="py-section">
     <div

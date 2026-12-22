@@ -122,6 +122,93 @@ collections:
                   - { label: "Label", name: "label", widget: "string" }
                   - { label: "Href", name: "href", widget: "string" }
 
+      - name: "pageContent"
+        label: "Page Images & Copy"
+        file: "src/data/pageContent.json"
+        format: "json"
+        fields:
+          - label: "Hero"
+            name: "hero"
+            widget: "object"
+            fields:
+              - { label: "Topper (small label)", name: "topper", widget: "string", required: false }
+              - { label: "Heading", name: "heading", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Primary Button Label", name: "ctaLabel", widget: "string" }
+              - { label: "Secondary Button Label", name: "secondaryLabel", widget: "string" }
+              - { label: "Hero Image", name: "image", widget: "image", required: false }
+              - { label: "Hero Image Alt Text", name: "imageAlt", widget: "string", required: false }
+          - label: "Home Page Sections"
+            name: "home"
+            widget: "object"
+            fields:
+              - { label: "Services Topper", name: "servicesTopper", widget: "string", required: false }
+              - { label: "Services Heading", name: "servicesHeading", widget: "string", required: false }
+              - { label: "Services Description", name: "servicesDescription", widget: "text", required: false }
+              - { label: "About Topper", name: "aboutTopper", widget: "string", required: false }
+              - { label: "About Heading", name: "aboutHeading", widget: "string", required: false }
+              - label: "About Body Paragraphs"
+                name: "aboutBody"
+                widget: "list"
+                field: { label: "Paragraph", name: "paragraph", widget: "text" }
+              - label: "About Benefits"
+                name: "aboutBenefits"
+                widget: "list"
+                field: { label: "Benefit", name: "benefit", widget: "string" }
+              - { label: "About Button Label", name: "aboutCtaLabel", widget: "string", required: false }
+              - { label: "About Image", name: "aboutImage", widget: "image", required: false }
+              - { label: "About Image Alt Text", name: "aboutImageAlt", widget: "string", required: false }
+              - { label: "Gallery Topper", name: "galleryTopper", widget: "string", required: false }
+              - { label: "Gallery Heading", name: "galleryHeading", widget: "string", required: false }
+              - { label: "Gallery Description", name: "galleryDescription", widget: "text", required: false }
+              - { label: "Gallery Button Label", name: "galleryCtaLabel", widget: "string", required: false }
+          - label: "CTA (Above Footer)"
+            name: "cta"
+            widget: "object"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Button Text", name: "buttonText", widget: "string" }
+          - label: "About Page"
+            name: "aboutPage"
+            widget: "object"
+            fields:
+              - { label: "Banner Title", name: "bannerTitle", widget: "string", required: false }
+              - { label: "Story Topper", name: "storyTopper", widget: "string", required: false }
+              - { label: "Story Heading", name: "storyHeading", widget: "string", required: false }
+              - { label: "Mission Heading", name: "missionHeading", widget: "string", required: false }
+              - { label: "Vision Heading", name: "visionHeading", widget: "string", required: false }
+              - { label: "Why Us Topper", name: "whyUsTopper", widget: "string", required: false }
+              - { label: "Why Us Heading", name: "whyUsHeading", widget: "string", required: false }
+              - { label: "Why Us Body", name: "whyUsBody", widget: "text", required: false }
+              - { label: "Full-width Image 1", name: "fullWidthImage1", widget: "image", required: false }
+              - { label: "Full-width Image 1 Alt Text", name: "fullWidthImage1Alt", widget: "string", required: false }
+              - { label: "Full-width Image 2", name: "fullWidthImage2", widget: "image", required: false }
+              - { label: "Full-width Image 2 Alt Text", name: "fullWidthImage2Alt", widget: "string", required: false }
+              - { label: "Team Topper", name: "teamTopper", widget: "string", required: false }
+              - { label: "Team Heading", name: "teamHeading", widget: "string", required: false }
+          - label: "Products Page"
+            name: "productsPage"
+            widget: "object"
+            fields:
+              - { label: "Banner Title", name: "bannerTitle", widget: "string", required: false }
+              - { label: "Heading", name: "heading", widget: "string", required: false }
+              - { label: "Description", name: "description", widget: "text", required: false }
+          - label: "Gallery Page"
+            name: "galleryPage"
+            widget: "object"
+            fields:
+              - { label: "Banner Title", name: "bannerTitle", widget: "string", required: false }
+              - { label: "Photos Heading", name: "photosHeading", widget: "string", required: false }
+              - { label: "Photos Description", name: "photosDescription", widget: "text", required: false }
+              - { label: "Videos Heading", name: "videosHeading", widget: "string", required: false }
+              - { label: "Videos Description", name: "videosDescription", widget: "text", required: false }
+          - label: "Contact Page"
+            name: "contactPage"
+            widget: "object"
+            fields:
+              - { label: "Banner Title", name: "bannerTitle", widget: "string", required: false }
+
       - name: "privacy"
         label: "Privacy Policy"
         file: "src/data/privacy.json"

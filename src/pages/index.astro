@@ -34,30 +34,11 @@ import { siteData } from '../data/siteData';
 >
   <Header slot="header" />
 
-  <Hero topper="" ctaLabel="Contact Us" secondaryLabel="Our Products" secondaryHref="/products" />
+  <Hero />
   <TrustBar />
-  <Services
-    heading="Our Products"
-    description="Affordable, cleaner cooking solutions for homes and institutions."
-  />
-  <About
-    heading="Clean Energy Led By Women"
-    body={[
-      "By 2012, firewood and charcoal were getting harder to find across Uganda. We founded AEST in June that year to give families and institutions affordable energy-efficient charcoal briquettes and improved cookstoves.",
-    ]}
-    benefits={[
-      "Fuel made from agricultural waste",
-      "Stoves designed to save fuel",
-      "Jobs and income for the community",
-    ]}
-    ctaLabel="Read Our Story"
-  />
-  <Gallery
-    description="Here's a look at what we make and where it's used."
-    ctaLabel="See more of our work"
-    ctaHref="/gallery"
-    limit={6}
-  />
+  <Services />
+  <About />
+  <Gallery limit={6} />
   <CTA />
 
   <Footer slot="footer" />

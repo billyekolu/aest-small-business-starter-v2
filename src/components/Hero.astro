@@ -1,9 +1,9 @@
 ---
 import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
-import { brand } from '../config/brand';
 import { siteData } from '../data/siteData';
-import { heroImage as localHeroImage } from '../config/images';
+import { heroImage as configHeroImage, heroImageAlt } from '../config/images';
+import pageContent from '../data/pageContent.json';
 
 const PLACEHOLDER = 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1200&q=80';
 
@@ -20,15 +20,15 @@ interface Props {
 }
 
 const {
-  topper = 'Licensed & Insured',
-  heading = brand.tagline,
-  description = brand.description,
-  ctaLabel = 'Get a Free Quote',
+  topper = pageContent.hero?.topper ?? '',
+  heading = pageContent.hero?.heading || siteData.tagline,
+  description = pageContent.hero?.description || siteData.description,
+  ctaLabel = pageContent.hero?.ctaLabel || 'Contact Us',
   ctaHref = '/contact',
-  secondaryLabel = 'Our Products',
+  secondaryLabel = pageContent.hero?.secondaryLabel || 'Our Products',
   secondaryHref = '/products',
-  imageSrc = localHeroImage ?? PLACEHOLDER,
-  imageAlt = 'Professional tradesperson at work',
+  imageSrc = configHeroImage ?? PLACEHOLDER,
+  imageAlt = heroImageAlt || 'AEST clean cooking products',
 } = Astro.props;
 ---
 
@@ -84,15 +84,27 @@ const {
       class="relative order-1 overflow-hidden rounded-lg shadow-xl aspect-4/3 lg:order-2"
       transition:name="hero-image"
     >
-      <Image
-        src={imageSrc}
-        alt={imageAlt}
-        width={800}
-        height={600}
-        loading="eager"
-        decoding="async"
-        class="size-full object-cover"
-      />
+      {typeof imageSrc === 'string' ? (
+        <img
+          src={imageSrc}
+          alt={imageAlt}
+          width={800}
+          height={600}
+          loading="eager"
+          decoding="async"
+          class="size-full object-cover"
+        />
+      ) : (
+        <Image
+          src={imageSrc}
+          alt={imageAlt}
+          width={800}
+          height={600}
+          loading="eager"
+          decoding="async"
+          class="size-full object-cover"
+        />
+      )}
     </div>
   </div>
 </section>

@@ -2,48 +2,40 @@
  * ─────────────────────────────────────────────────────────────────────────────
  * IMAGE CONFIGURATION
  * ─────────────────────────────────────────────────────────────────────────────
- * This is the single file to edit when swapping placeholder images for a
- * client's real photos. Astro will automatically optimize local imported
- * images at build time (WebP/AVIF conversion, srcset generation, CLS-safe dimensions).
+ * Gallery photos/videos and key page images are CMS-managed.
  *
- * Gallery photos and videos are CMS-managed:
- *   - Gallery: src/data/gallery.json (via /admin -> Media -> Gallery Photos)
- *   - Videos:  src/data/videos.json  (via /admin -> Media -> Videos)
+ * CMS-managed:
+ *   - Gallery:     src/data/gallery.json      (/admin -> Gallery & Videos)
+ *   - Videos:      src/data/videos.json
+ *   - Page images: src/data/pageContent.json  (/admin -> Site Content -> Page Images & Copy)
  *
  * CMS uploads are stored in public/images/uploads/ and referenced by public URL.
+ * Local imported images below are used as fallbacks when CMS image is empty.
  * ─────────────────────────────────────────────────────────────────────────────
  */
 
 import type { ImageMetadata } from 'astro';
 import galleryData from '../data/gallery.json';
+import pageContent from '../data/pageContent.json';
 
 // ── Hero ──────────────────────────────────────────────────────────────────────
-// Recommended: landscape, at least 1600 × 1200 px
-// To swap: replace the file in src/assets/images/hero/ and update the filename.
-import heroImage from '../assets/images/hero/hero.jpg';
-export { heroImage };
+// Local fallback (optimized by Astro). CMS image (pageContent.hero.image) takes priority when set.
+import heroImageFallback from '../assets/images/hero/hero.jpg';
+export const heroImage: ImageMetadata | string = pageContent.hero?.image || heroImageFallback;
+export const heroImageAlt: string = pageContent.hero?.imageAlt || 'AEST clean cooking products';
 
-// ── About ─────────────────────────────────────────────────────────────────────
-// Recommended: portrait or square, at least 900 × 700 px
-// To use: drop your file into src/assets/images/about/, then uncomment the
-// import below, update the filename, and change the export to: export { aboutImage };
-//
-// import aboutImage from '../assets/images/about/team.jpg';
-export const aboutImage: ImageMetadata | undefined = undefined;
-//comment out above and uncomment below to use your own image
-// export { aboutImage };
+// ── About (home section) ──────────────────────────────────────────────────────
+export const aboutImage: ImageMetadata | string | undefined =
+  pageContent.home?.aboutImage || undefined;
+export const aboutImageAlt: string = pageContent.home?.aboutImageAlt || 'AEST team and products';
 
 // ── About page full-width images ──────────────────────────────────────────────
-// Two stacked, full-container-width images shown after the team section.
-// Recommended: landscape, at least 1600 × 900 px.
-// To use local files: drop into src/assets/images/about/, then uncomment imports.
-//
-// import aboutFullWidthImage1 from '../assets/images/about/about-wide-1.jpg';
-// import aboutFullWidthImage2 from '../assets/images/about/about-wide-2.jpg';
 export const aboutFullWidthImage1: ImageMetadata | string =
-  'https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1600&q=80';
+  pageContent.aboutPage?.fullWidthImage1 || 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1600&q=80';
 export const aboutFullWidthImage2: ImageMetadata | string =
-  'https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1600&q=80';
+  pageContent.aboutPage?.fullWidthImage2 || 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1600&q=80';
+export const aboutFullWidthImage1Alt: string = pageContent.aboutPage?.fullWidthImage1Alt || 'The AEST team at work';
+export const aboutFullWidthImage2Alt: string = pageContent.aboutPage?.fullWidthImage2Alt || 'AEST team collaboration';
 
 // ── Gallery — CMS-managed ─────────────────────────────────────────────────────
 // Managed via /admin -> Media -> Gallery Photos (src/data/gallery.json).

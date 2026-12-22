@@ -2,6 +2,7 @@
 import { Image } from "astro:assets";
 import { galleryImages as defaultImages } from "../config/images";
 import type { GalleryImage } from "../config/images";
+import pageContent from '../data/pageContent.json';
 
 interface Props {
   topper?: string;
@@ -14,11 +15,11 @@ interface Props {
 }
 
 const {
-  topper = "Our Work",
-  heading = "Examples of our work",
-  description = "See the quality and attention to detail we bring to every job.",
+  topper = pageContent.home?.galleryTopper || "Our Work",
+  heading = pageContent.home?.galleryHeading || "Examples of our work",
+  description = pageContent.home?.galleryDescription || "See the quality and attention to detail we bring to every job.",
   images = defaultImages,
-  ctaLabel = "See more of our work",
+  ctaLabel = pageContent.home?.galleryCtaLabel || "See more of our work",
   ctaHref = "/gallery",
   limit,
 } = Astro.props;

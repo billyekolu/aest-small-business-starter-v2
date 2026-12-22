@@ -7,53 +7,67 @@ import CTA from '../components/CTA.astro';
 import { Image } from 'astro:assets';
 import { brand } from '../config/brand';
 import { siteData } from '../data/siteData';
-import { aboutFullWidthImage1, aboutFullWidthImage2 } from '../config/images';
+import { aboutFullWidthImage1, aboutFullWidthImage2, aboutFullWidthImage1Alt, aboutFullWidthImage2Alt } from '../config/images';
+import pageContent from '../data/pageContent.json';
 
 const { about } = siteData;
+const pc = pageContent.aboutPage;
 ---
 
 <BaseLayout title="About Us" description={`Learn about ${brand.name} — our story, team, and commitment to quality service.`}>
   <Header slot="header" />
 
-  <Banner title="About Us" />
+  <Banner title={pc.bannerTitle || 'Our Story'} />
 
   <!-- Story -->
   <section class="py-section">
     <div class="mx-auto max-w-site px-4 sm:px-6">
       <div class="grid grid-cols-1 items-center gap-8 lg:grid-cols-2 lg:gap-14">
         <div class="overflow-hidden rounded-lg shadow-lg">
-          <img
-            src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=800&q=80"
-            alt="Our team planning a project together"
-            width={800}
-            height={600}
-            loading="lazy"
-            class="size-full object-cover"
-          />
+          {typeof aboutFullWidthImage1 === 'string' ? (
+            <img
+              src={aboutFullWidthImage1}
+              alt={aboutFullWidthImage1Alt}
+              width={800}
+              height={600}
+              loading="lazy"
+              class="size-full object-cover"
+            />
+          ) : (
+            <Image
+              src={aboutFullWidthImage1}
+              alt={aboutFullWidthImage1Alt}
+              width={800}
+              height={600}
+              loading="lazy"
+              class="size-full object-cover"
+            />
+          )}
         </div>
         <div class="space-y-5">
-          <h2 class="font-heading text-h2 font-bold uppercase text-text">Our Story</h2>
+          <span class="text-topper font-bold uppercase tracking-widest text-accent">{pc.storyTopper || 'Our Story'}</span>
+          <h2 class="font-heading text-h2 font-bold uppercase text-text">{pc.storyHeading || 'The AEST Story'}</h2>
           {about.story.map((paragraph) => (
             <p class="text-text-muted leading-relaxed">{paragraph}</p>
           ))}
 
           {about.mission && (
             <>
-              <h3 class="font-heading text-h3 font-bold uppercase text-text">Our Mission</h3>
+              <h3 class="font-heading text-h3 font-bold uppercase text-text">{pc.missionHeading || 'Our Mission'}</h3>
               <p class="text-text-muted leading-relaxed">{about.mission}</p>
             </>
           )}
 
           {about.vision && (
             <>
-              <h3 class="font-heading text-h3 font-bold uppercase text-text">Our Vision</h3>
+              <h3 class="font-heading text-h3 font-bold uppercase text-text">{pc.visionHeading || 'Our Vision'}</h3>
               <p class="text-text-muted leading-relaxed">{about.vision}</p>
             </>
           )}
 
           {about.values?.length > 0 && (
             <>
-              <h3 class="font-heading text-h3 font-bold uppercase text-text">Our Values</h3>
+              <h3 class="font-heading text-h3 font-bold uppercase text-text">{pc.whyUsHeading || 'Our Core Values'}</h3>
               <ul class="space-y-2 text-text-muted" role="list">
                 {about.values.map((value) => (
                   <li>{value}</li>
@@ -70,8 +84,8 @@ const { about } = siteData;
   <section class="py-section">
     <div class="mx-auto max-w-site px-4 sm:px-6">
       <div class="mx-auto mb-10 max-w-2xl text-center">
-        <span class="text-topper font-bold uppercase tracking-widest text-accent">Our Team</span>
-        <h2 class="mt-2 font-heading text-h2 font-bold uppercase text-text">Meet the crew</h2>
+        <span class="text-topper font-bold uppercase tracking-widest text-accent">{pc.teamTopper || 'Our Team'}</span>
+        <h2 class="mt-2 font-heading text-h2 font-bold uppercase text-text">{pc.teamHeading || 'The people behind the work'}</h2>
       </div>
 
       <div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
@@ -113,7 +127,7 @@ const { about } = siteData;
         {typeof aboutFullWidthImage1 === 'string' ? (
           <img
             src={aboutFullWidthImage1}
-            alt="AEST team and community at work"
+            alt={aboutFullWidthImage1Alt}
             width={1600}
             height={900}
             loading="lazy"
@@ -123,7 +137,7 @@ const { about } = siteData;
         ) : (
           <Image
             src={aboutFullWidthImage1}
-            alt="AEST team and community at work"
+            alt={aboutFullWidthImage1Alt}
             width={1600}
             height={900}
             loading="lazy"
@@ -136,7 +150,7 @@ const { about } = siteData;
         {typeof aboutFullWidthImage2 === 'string' ? (
           <img
             src={aboutFullWidthImage2}
-            alt="Clean cooking solutions in use"
+            alt={aboutFullWidthImage2Alt}
             width={1600}
             height={900}
             loading="lazy"
@@ -146,7 +160,7 @@ const { about } = siteData;
         ) : (
           <Image
             src={aboutFullWidthImage2}
-            alt="Clean cooking solutions in use"
+            alt={aboutFullWidthImage2Alt}
             width={1600}
             height={900}
             loading="lazy"
