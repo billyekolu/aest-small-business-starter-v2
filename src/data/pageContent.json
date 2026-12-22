@@ -49,7 +49,9 @@
     "fullWidthImage2": "/images/site/about-wide-2.jpg",
     "fullWidthImage2Alt": "AEST charcoal briquette production team",
     "teamTopper": "Our Team",
-    "teamHeading": "The people behind the work"
+    "teamHeading": "The people behind the work",
+    "storyImage": "/images/site/about-story.jpg",
+    "storyImageAlt": "AEST workers extruding charcoal briquettes from a machine"
   },
   "productsPage": {
     "bannerTitle": "Our Products",

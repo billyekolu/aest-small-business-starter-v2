@@ -181,6 +181,8 @@ collections:
               - { label: "Why Us Topper", name: "whyUsTopper", widget: "string", required: false }
               - { label: "Why Us Heading", name: "whyUsHeading", widget: "string", required: false }
               - { label: "Why Us Body", name: "whyUsBody", widget: "text", required: false }
+              - { label: "Story Image (Our Story section)", name: "storyImage", widget: "image", required: false }
+              - { label: "Story Image Alt Text", name: "storyImageAlt", widget: "string", required: false }
               - { label: "Full-width Image 1", name: "fullWidthImage1", widget: "image", required: false }
               - { label: "Full-width Image 1 Alt Text", name: "fullWidthImage1Alt", widget: "string", required: false }
               - { label: "Full-width Image 2", name: "fullWidthImage2", widget: "image", required: false }

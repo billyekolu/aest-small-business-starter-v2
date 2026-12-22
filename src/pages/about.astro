@@ -23,22 +23,22 @@ const pc = pageContent.aboutPage;
   <section class="py-section">
     <div class="mx-auto max-w-site px-4 sm:px-6">
       <div class="grid grid-cols-1 items-center gap-8 lg:grid-cols-2 lg:gap-14">
-        <div class="overflow-hidden rounded-lg shadow-lg">
-          {typeof aboutFullWidthImage1 === 'string' ? (
+        <div class="overflow-hidden rounded-lg shadow-lg aspect-[4/5]">
+          {typeof (pc.storyImage || aboutFullWidthImage1) === 'string' ? (
             <img
-              src={aboutFullWidthImage1}
-              alt={aboutFullWidthImage1Alt}
+              src={(pc.storyImage || aboutFullWidthImage1) as string}
+              alt={pc.storyImageAlt || aboutFullWidthImage1Alt}
               width={800}
-              height={600}
+              height={1000}
               loading="lazy"
               class="size-full object-cover"
             />
           ) : (
             <Image
-              src={aboutFullWidthImage1}
-              alt={aboutFullWidthImage1Alt}
+              src={(pc.storyImage || aboutFullWidthImage1) as any}
+              alt={pc.storyImageAlt || aboutFullWidthImage1Alt}
               width={800}
-              height={600}
+              height={1000}
               loading="lazy"
               class="size-full object-cover"
             />
