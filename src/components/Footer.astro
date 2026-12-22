@@ -1,6 +1,8 @@
 ---
+import { Image } from 'astro:assets';
 import { brand } from '../config/brand';
 import { siteData } from '../data/siteData';
+import logo from '../assets/images/brand/logo.png';
 
 const year = new Date().getFullYear();
 const { footerNav } = siteData;
@@ -13,8 +15,8 @@ const { footerNav } = siteData;
       <!-- Brand -->
       <div class="sm:col-span-2 lg:col-span-1">
         <div class="flex flex-col gap-2">
-        <a href="/" class="font-heading text-lg font-bold uppercase tracking-wide text-footer-heading">
-          {brand.name}
+        <a href="/" class="inline-flex items-center" aria-label={brand.name}>
+          <Image src={logo} alt={brand.name} class="h-10 w-auto sm:h-12" loading="lazy" decoding="async" />
         </a>
         <span class="text-xs font-medium">
           {siteData.license}

@@ -1,6 +1,8 @@
 ---
+import { Image } from "astro:assets";
 import { brand } from "../config/brand";
 import { siteData } from "../data/siteData";
+import logo from "../assets/images/brand/logo.png";
 
 const { nav } = siteData;
 const strip = (p: string) =>
@@ -19,9 +21,10 @@ const currentPath = strip(Astro.url.pathname);
     <div class="flex flex-col gap-2">
     <a
       href="/"
-      class="font-heading text-xl font-bold uppercase tracking-wide text-primary transition-opacity hover:opacity-80"
+      class="inline-flex items-center transition-opacity hover:opacity-80"
+      aria-label={brand.name}
     >
-      {brand.name}
+      <Image src={logo} alt={brand.name} class="h-10 w-auto sm:h-12" loading="eager" decoding="async" />
     </a>
       <span class="rounded-full lg:hidden text-xs font-medium">
         {siteData.license}
